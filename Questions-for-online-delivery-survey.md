@@ -1,1 +1,16 @@
 ## Survey questions for online delivery protocols used by DAISY community
+# Libraries that implemented DODP
+Have you implemented DODP V1, V2 or both?
+What are the strenght of DODP?
+What limitations would you like to be addressed?
+Are you satisfied with the current authorisation method?
+Do you think moving to a more modern authorisation scheme like OAuth2 would be beneficial or required by your organisation?
+# Libraries that are not using DODP
+When you made the choice, were you aware that DODP existed?
+If you were aware of DODP, what are the reasons you decided to build you own API?
+Are there any ìmprovements in DODP that would make you reconsider your decision?
+# Hardware and software stakeholders
+What limitations would you like to be addressed?
+Have you implemented DODP V1, V2 or both?
+Do you think moving to a more modern authorisation scheme like OAuth2 would be a challenge for you?
+What are the impacts of multiple non DODP services?

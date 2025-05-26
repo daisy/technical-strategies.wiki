@@ -6,7 +6,7 @@
 * Email
 * How many users and books do you have?
 * What kind of content are you distributing right now?
-* Are there any plan to move to another format?
+* Are there any plan to move to another content format?
 # Libraries that implemented DODP
 * Have you implemented DODP V1, V2 or both?
 * How long have you been using DODP and how many users are you covering?

@@ -16,16 +16,16 @@
 * Are you satisfied with the current authorisation method?
 * Do you think moving to a more modern authorisation scheme like OAuth2 would be beneficial or required by your organisation?
 * Are there any upcoming organisational or legal requirements that might affect your ability to use DODP?
-** More specifically, are they specific requirements that are needed (2FA, OAuth2, etc...)
+* More specifically, are they specific requirements that are needed (2FA, OAuth2, etc...)
 * Is there a need for multiple protocols?
 * Any experience with OPDS that you'll like to share with us?
 # Libraries that are not using DODP
+* How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * When you made the choice, were you aware that DODP existed?
 * If you were aware of DODP, what are the reasons you decided to build you own API or use another existing protocol?
 * Are there any ìmprovements in DODP that would make you reconsider your decision?
-* How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * If you don't have any online delivery, what are your plans?
-* What kind of assistance would you need to move ahead?
+* What kind of assistance would you need to move ahead with online deliver?
 * Do you need more information about DODP to help you understand it?
 # Hardware and software stakeholders
 * What kind of solutions do you offer?

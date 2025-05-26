@@ -19,6 +19,7 @@
 * More specifically, are they specific requirements that are needed (2FA, OAuth2, etc...)
 * Is there a need for multiple protocols?
 * Any experience with OPDS that you'll like to share with us?
+* Any additional comments you like to share with us? 
 # Libraries that are not using DODP
 * How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * When you made the choice, were you aware that DODP existed?
@@ -27,9 +28,11 @@
 * If you don't have any online delivery, what are your plans?
 * What kind of assistance would you need to move ahead with online deliver?
 * Do you need more information about DODP to help you understand it?
+* Any additional comments you like to share with us? 
 # Hardware and software stakeholders
 * What kind of solutions do you offer?
 * What limitations would you like to be addressed?
 * Have you implemented DODP V1, V2 or both?
 * Do you think moving to a more modern authorisation scheme like OAuth2 would be a challenge for you?
 * What are the impacts of multiple services?
+* Any additional comments you like to share with us? 

@@ -10,9 +10,9 @@
 # Libraries that implemented DODP
 * Have you implemented DODP V1, V2 or both?
 * How long have you been using DODP and how many users are you covering?
-* What are the strenght of DODP?
-* Did you have to implement additional services around DODP?
+* What are the strength of DODP?
 * What limitations would you like to be addressed?
+* Did you have to implement additional services around DODP?
 * Are you satisfied with the current authorisation method?
 * Do you think moving to a more modern authorisation scheme like OAuth2 would be beneficial or required by your organisation?
 * Are there any upcoming organisational or legal requirements that might affect your ability to use DODP?
@@ -26,6 +26,7 @@
 * How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * If you don't have any online delivery, what are your plans?
 * What kind of assistance would you need to move ahead?
+* Do you need more information about DODP to help you understand it?
 # Hardware and software stakeholders
 * What kind of solutions do you offer?
 * What limitations would you like to be addressed?

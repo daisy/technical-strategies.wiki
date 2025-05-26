@@ -1,16 +1,16 @@
 
 
 ## Survey questions for online delivery protocols used by DAISY community
-# Introduction
+### Introduction
 * Name
 * Email
 * How many users and books do you have?
 * What kind of content are you distributing right now?
 * Are there any plan to move to another content format?
-# Libraries that implemented DODP
+### Libraries that implemented DODP
 * Have you implemented DODP V1, V2 or both?
 * How long have you been using DODP and how many users are you covering?
-* What are the strength of DODP?
+* What are the strengths of DODP?
 * What limitations would you like to be addressed?
 * Did you have to implement additional services around DODP?
 * Are you satisfied with the current authorisation method?
@@ -20,16 +20,17 @@
 * Is there a need for multiple protocols?
 * Any experience with OPDS that you'll like to share with us?
 * Any additional comments you like to share with us? 
-# Libraries that are not using DODP
+### Libraries that are not using DODP
 * How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * When you made the choice, were you aware that DODP existed?
 * If you were aware of DODP, what are the reasons you decided to build you own API or use another existing protocol?
-* Are there any ìmprovements in DODP that would make you reconsider your decision?
+* Are there any improvements in DODP that would make you reconsider your decision?
 * If you don't have any online delivery, what are your plans?
-* What kind of assistance would you need to move ahead with online deliver?
+* What kind of assistance would you need to move ahead with online delivery?
 * Do you need more information about DODP to help you understand it?
 * Any additional comments you like to share with us? 
-# Hardware and software stakeholders
+
+### Hardware and software stakeholders
 * What kind of solutions do you offer?
 * What limitations would you like to be addressed?
 * Have you implemented DODP V1, V2 or both?

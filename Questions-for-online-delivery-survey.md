@@ -4,12 +4,15 @@
 ### Introduction
 * Name
 * Email
-* How many users and books do you have?
-* What kind of content are you distributing right now?
+* Organization
+* How many books on average do you distribute or intend to distribute in a month?
+* How many users do you serve?
+* What kind of content are you distributing right now (DAISY 2.02, NISO, PDF, EPUB 3,BRF, etc...)?
 * Are there any plan to move to another content format?
+## The survey has three sections. Please answer the section which matches your organization.
 ### Libraries that implemented DODP
 * Have you implemented DODP V1, V2 or both?
-* How long have you been using DODP and how many users are you covering?
+* How long have you been using DODP and how many users are you covering through it?
 * What are the strengths of DODP?
 * What limitations would you like to be addressed?
 * Did you have to implement additional services around DODP?
@@ -17,7 +20,7 @@
 * Do you think moving to a more modern authorisation scheme like OAuth2 would be beneficial or required by your organisation?
 * Are there any upcoming organisational or legal requirements that might affect your ability to use DODP?
 * More specifically, are they specific requirements that are needed (2FA, OAuth2, etc...)
-* Is there a need for multiple protocols?
+* Is there a need for multiple protocols for online delivery?
 * Any experience with OPDS that you'll like to share with us?
 * Any additional comments you like to share with us? 
 ### Libraries that are not using DODP
@@ -25,7 +28,7 @@
 * When you made the choice, were you aware that DODP existed?
 * If you were aware of DODP, what are the reasons you decided to build you own API or use another existing protocol?
 * Are there any improvements in DODP that would make you reconsider your decision?
-* If you don't have any online delivery, what are your plans?
+* If you are not distributing through any online delivery system, what are your plans for distribution?
 * What kind of assistance would you need to move ahead with online delivery?
 * Do you need more information about DODP to help you understand it?
 * Any additional comments you like to share with us? 

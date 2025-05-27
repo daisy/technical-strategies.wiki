@@ -10,7 +10,7 @@
 * What kind of content are you distributing right now (DAISY 2.02, NISO, PDF, EPUB 3,BRF, etc...)?
 * Are there any plan to move to another content format?
 ## The survey has three sections. Please answer the section which matches your organization.
-### Libraries that implemented DODP
+### Libraries that implemented DODP (DAISY Online Delivery Protocol)
 * Have you implemented DODP V1, V2 or both?
 * How long have you been using DODP and how many users are you covering through it?
 * What are the strengths of DODP?
@@ -23,7 +23,7 @@
 * Is there a need for multiple protocols for online delivery?
 * Any experience with OPDS that you'll like to share with us?
 * Any additional comments you like to share with us? 
-### Libraries that are not using DODP
+### Libraries that are not using DODP ((DAISY Online Delivery Protocol)
 * How are you distributing your books currently (CD, Memory device, web based services, etc)?
 * When you made the choice, were you aware that DODP existed?
 * If you were aware of DODP, what are the reasons you decided to build you own API or use another existing protocol?

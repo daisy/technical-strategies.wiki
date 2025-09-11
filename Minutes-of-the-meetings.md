@@ -1,3 +1,92 @@
+
+## Meeting held on September 9, 2025
+
+Dominic presented a summary of the survey responses from libraries and companies regarding DAISY Online Delivery Protocol.
+* Dominic: Noted that not as many libraries responded as hoped, but there was feedback from both DODP users and non-users
+* Frank: Pointed out that several libraries using DODP were missing from the responses (MTM, Nota, Brands more)
+* Dominic: Discovered the Excel file contained more complete data than the Word summary document
+Avneesh: Agreed to suggestion of sending follow-up emails to the DAISY Members Mailing List, DAISY Technical Strategies Forum, and DAISY Friends Mailing List
+
+Dominic mentioned that he will put together the contacts of organizations from whom we need feedback. We can contact them first and then decide if we need to do a broadcast to DAISY mailing lists.
+
+Conclusion: 
+
+* The survey provided valuable insights but needs additional responses
+* Dominic will review and update the documents with the latest survey entries
+
+DODP Strengths and Limitations:
+
+Dominic presented the strengths and limitations of DODP as reported in the survey.
+* Dominic: Reported strengths include seamless compatibility with assistive devices, reliable integration with library catalogues, stable content delivery, and support for bookmarks and media overlays
+* Dominic: Noted that hardware devices are beneficial for less technical users, particularly older users
+* Dominic: Highlighted challenges including SOAP being cumbersome (with preference for REST API and JSON), security concerns with username/password authentication, and metadata inconsistencies
+* Dominic: Mentioned that some libraries in developing countries reported device compatibility issues
+* Dominic: Noted dynamic menus and search limitations make the product less usable for modern browsing needs
+
+Conclusion:
+
+* DODP has several strengths that should be preserved in any future solution
+* Technical and security limitations need to be addressed
+* User experience varies significantly between implementations
+
+Alternative Solutions:
+
+The group discussed alternative approaches that some libraries have implemented instead of DODP.
+
+* Dominic: Reported that New Zealand and NLS implemented custom REST APIs
+* Dominic: Mentioned that Association in France chose OPDS due to faster response time and better developer support
+* Dominic: Noted that the National Library of Norway is implementing OPDS for content browsing alongside their existing DODP implementation
+* Hadrien: Explained that he is the creator and editor of the OPDS specification, which is actively maintained and developed
+* Hadrien: Mentioned that OPDS is being considered for NISO standardization, potentially leading to ISO standardization
+* Hadrien: Noted that several Scandinavian libraries have moved new apps to OPDS while maintaining DODP for legacy devices
+
+Conclusion:
+* Many libraries are exploring or implementing alternatives to DODP
+* OPDS is gaining adoption in both specialized and public libraries
+* Libraries would need to maintain DODP alongside newer solutions for legacy support
+
+Feature Gap Analysis:
+
+The group discussed the need to identify feature requirements before evaluating potential solutions.
+* Avneesh: Suggested focusing on identifying high, medium, and low priority features rather than immediately comparing DODP and OPDS
+* Dominic: Agreed that understanding requirements should come before evaluating solutions
+* Didier: Noted that both discovery functionality and interactivity (bookmarks, reading position, wishlists) are important
+* Hadrien: Mentioned the concept of "feature gap" between what's available and what's needed
+* Didier: Suggested looking at the requirements from the reading app working group for alignment
+* George: Proposed categorizing features as user-facing, library-facing, and implementation features
+* Dominic: Added that legal/security requirements should also be considered
+* Hadrien: Raised the importance of considering different client types (apps, specialized devices, web apps)
+* Frank: Emphasized that all device types should be considered without exclusion
+
+Conclusion:
+* The group will create a comprehensive feature requirements list
+* Features will be categorized by type (user, library, technical, legal)
+* Requirements from the reading app working group will be considered
+* All types of client devices should be supported
+
+Work Plan and Next Steps:
+
+The group discussed how to proceed with developing feature requirements.
+* Dominic: Proposed that a small group draft initial feature requirements for review by the larger group
+* Avneesh: Agreed that having a draft document would provide a good starting point for feedback
+* Dominic: Suggested that after finalizing requirements, they could evaluate how different solutions meet those requirements
+* Avneesh: Emphasized the importance of creating something that will make a difference, noting that not many people migrated from DODP 1.0 to 2.0
+* Dominic: Expressed concern about creating "just another format" that won't be used
+* Avneesh: Suggested meeting in 3 weeks rather than 2 weeks to allow sufficient time for preparation
+
+Conclusion :
+* Dominic and Frank will work on a draft feature requirements list
+* The next meeting will be held in 3 weeks (September 30th)
+* The goal is to create something that libraries will actually implement
+
+Action items:
+* Dominic : Set up wiki for document sharing
+* Dominic: Review and update the survey summary document with the latest entries
+* Dominic: Identify libraries that haven't responded and reach out to them specifically
+* Dominic:  Work with Frank to create a draft feature requirements list
+* Frank: Send Avneesh a list of specific people to contact for survey responses
+* Frank: Work with Dominic on draft feature requirements list
+
 ## Meeting held on May 6, 2025
 
 Present: arne kyrkjebo, Avneesh Singh, Michi Zaugg, David Andrews, Dipendra Manocha, Mathieu, Boris Gorousso, George Kerscher, Didier De Schepper, espen, Willow Free, Edmar Schut, Dominic Labbé, Frank Allemeersch, Daniel Dam Freiling, Guillaume Maassen, Nicolas Pavie, agaudry, Gregorio Pellegrino, Charles LaPierre

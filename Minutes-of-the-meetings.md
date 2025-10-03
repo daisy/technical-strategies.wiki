@@ -1,5 +1,62 @@
 
+## Meeting held on September 30, 2025
+
+
+Dominic: Presented categories including general implementation, organization requirements, security, and user experience
+Dominic: General implementation includes open source technology, no browser requirement, and multi-platform support
+Dominic: Organization requirements include business rules, lending vs. acquisition modes, content type independence, downloads/streaming support, notifications, and content expiration
+Dominic: Security includes username/password authentication and DRM-protected content
+Dominic: User experience includes dynamic menus, text/voice search, online bookshelf, predefined lists, and bookmark/position storage
+
+Additional features suggested 
+didier.deschepper: Suggested standardizing features currently implemented via dynamic menus
+Frank: Mentioned considering implementation costs for libraries switching from current DODP
+arne: Suggested remote support capabilities for assisting users
+Richard: Suggested adding highlights and notes alongside bookmarks
+George: Proposed teacher-assigned reading lists
+didier.deschepper: Suggested wishlist functionality as an example of predefined lists
+Michi: Suggested watermarking as an alternative to DRM
+Michi: Proposed better error handling and logging
+Frank: Mentioned error reporting for content issues
+didier.deschepper: Emphasized internationalization support
+Hadrien: Suggested faceted search, contextual browsing, and metadata handling
+arne: Proposed support for multiple library sources/accounts
+
+Terminology and approach
+Discussion about how to frame requirements in a technology-agnostic way.
+Hadrien: Suggested focusing on user needs rather than specific implementation details
+Hadrien: Noted some terms like "dynamic menus" are very DODP-specific
+Dominic: Emphasized the need to consider what current libraries are using to ensure adoption
+Avneesh: Suggested adding descriptions for technical terms to make them accessible to those unfamiliar with DODP
+
+
+Discussion of specific technical aspects that should be considered.
+didier.deschepper: Raised concerns about performance, particularly with search results and metadata
+Hadrien: Discussed challenges with consolidating search results across multiple libraries
+Hadrien: Mentioned existing standards like JSON Problem Details Document for error handling
+didier.deschepper: Suggested making the API more coarse-grained to improve performance
+
+Action items
+Dominic:
+* Update the feature list based on meeting discussion
+* Add descriptions to technical terms
+* Share the updated list for review
+* Move the list to GitHub at some point
+
+Avneesh:
+* Send the link to the GitHub repository on the mailing list
+* Set up meeting invite for Oct 21.
+
+Richard:
+* Share the link to the user requirements for DAISY reading apps document
+
+All participants:
+* Review the updated feature list when shared
+* Continue discussions on the mailing list or GitHub issues
+* Prepare for prioritization discussion at the next meeting
+
 ## Meeting held on September 9, 2025
+
 
 Dominic presented a summary of the survey responses from libraries and companies regarding DAISY Online Delivery Protocol.
 * Dominic: Noted that not as many libraries responded as hoped, but there was feedback from both DODP users and non-users

@@ -1,42 +1,134 @@
 
+## Meeting held on October 21, 2025
+
+
+Topic: Requirements spreadsheet refinement:
+
+* Dominic presented a spreadsheet with requirements for evaluating technical solutions for DAISY libraries.
+* Dominic: Reviewed categories including open source technology requirements, implementation concerns, organization requirements, security, and user experience features
+•* George: Suggested expanding metadata requirements to include citation information and accessibility metadata
+* Richard: Recommended adding per-title user settings (size, colors, voice speed) to the requirements
+* Hadrien: Raised concerns about analytics requirements being too complex for open systems
+* Frank: Mentioned copyright payment requirements where libraries only pay if a certain percentage of a book is read
+* Dominic: Explained the need for libraries to control content presentation and rights management
+
+Conclusion:
+
+The spreadsheet needs further refinement with clearer language and more specific requirements. Business rules need to be broken down into more specific categories like rights management. The group will continue refining the document offline
+
+Topic: Potential solutions to evaluate:
+
+The group discussed which technical solutions should be evaluated against their requirements.
+
+* Dominic: Asked which solutions should be evaluated beyond DODP (DAISY Online Delivery Protocol)
+* Hadrien: Suggested OPDS as the main alternative, noting it's increasingly used  public libraries in about 20 countries
+* Richard: Proposed including the Bookshare API since it's been adopted by multiple libraries
+* George: Supported including Bookshare to potentially encourage its adoption of whatever standard is eventually recommended
+* Avneesh: Suggested inviting Bookshare engineers to fill in the information about their solution
+
+Conclusion:
+
+The group agreed to evaluate DODP (versions 1 and 2), OPDS, and the Bookshare API
+
+Topic: Process for evaluation and prioritization:
+
+The group discussed how to proceed with evaluating solutions against requirements.
+
+* Avneesh: Asked whether they should first identify essential vs. nice-to-have features
+* Didier: Suggested evaluating existing solutions first to see which is the closest match
+* Dominic: Noted that determining the closest match depends on what's considered essential
+* Hadrien: Raised the question of whether the solution should work only for specialized libraries or also for public and academic libraries
+* Avneesh: Emphasized the need to get input from public libraries even if specialized libraries are the primary focus
+
+Conclusion 
+
+Dominic will update the document with clarifications and recirculate it. The group will review and provide feedback offline. At the next meeting in two weeks, they'll discuss next steps and decide on the evaluation process
+
+Topic: Outreach to broader library community:
+
+The group discussed the importance of getting feedback from a wider range of libraries.
+
+* Avneesh: Suggested sending the refined document to all DAISY members and announcing it at the upcoming DAISY board meeting
+* Hadrien: Mentioned that his organization has set up a task force on OPDS interoperability with 20-25 members including specialized, public, and academic libraries
+* Dominic: Emphasized that any solution should be chosen based on how well it meets needs, not just because of its popularity
+
+Conclusion:
+
+The group will finalize a draft in the next two weeks that can be circulated to more libraries. They will seek input from both specialized and public libraries
+
+Action items:
+* Dominic: Update the requirements document with clarifications
+* Dominic: Break down "business rules" into more specific categories
+* Dominic: Add user settings as a requirement
+* Dominic: Recirculate the updated document to the group
+* All participants: Review the updated document offline and provide feedback
+* Avneesh: Announce the draft features list at the upcoming DAISY board meeting
+* Avneesh: Prepare for outreach to DAISY members once the document is finalized
+
 ## Meeting held on September 30, 2025
 
 
 Dominic: Presented categories including general implementation, organization requirements, security, and user experience
+
 Dominic: General implementation includes open source technology, no browser requirement, and multi-platform support
+
 Dominic: Organization requirements include business rules, lending vs. acquisition modes, content type independence, downloads/streaming support, notifications, and content expiration
+
 Dominic: Security includes username/password authentication and DRM-protected content
+
 Dominic: User experience includes dynamic menus, text/voice search, online bookshelf, predefined lists, and bookmark/position storage
 
 Additional features suggested 
+
 didier.deschepper: Suggested standardizing features currently implemented via dynamic menus
+
 Frank: Mentioned considering implementation costs for libraries switching from current DODP
+
 arne: Suggested remote support capabilities for assisting users
+
 Richard: Suggested adding highlights and notes alongside bookmarks
+
 George: Proposed teacher-assigned reading lists
+
 didier.deschepper: Suggested wishlist functionality as an example of predefined lists
+
 Michi: Suggested watermarking as an alternative to DRM
+
 Michi: Proposed better error handling and logging
+
 Frank: Mentioned error reporting for content issues
+
 didier.deschepper: Emphasized internationalization support
+
 Hadrien: Suggested faceted search, contextual browsing, and metadata handling
+
 arne: Proposed support for multiple library sources/accounts
 
 Terminology and approach
+
 Discussion about how to frame requirements in a technology-agnostic way.
+
 Hadrien: Suggested focusing on user needs rather than specific implementation details
+
 Hadrien: Noted some terms like "dynamic menus" are very DODP-specific
+
 Dominic: Emphasized the need to consider what current libraries are using to ensure adoption
+
 Avneesh: Suggested adding descriptions for technical terms to make them accessible to those unfamiliar with DODP
 
 
 Discussion of specific technical aspects that should be considered.
+
 didier.deschepper: Raised concerns about performance, particularly with search results and metadata
+
 Hadrien: Discussed challenges with consolidating search results across multiple libraries
+
 Hadrien: Mentioned existing standards like JSON Problem Details Document for error handling
+
 didier.deschepper: Suggested making the API more coarse-grained to improve performance
 
 Action items
+
 Dominic:
 * Update the feature list based on meeting discussion
 * Add descriptions to technical terms

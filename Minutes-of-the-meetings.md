@@ -1,4 +1,122 @@
 
+## Meeting held on November 4, 2025
+
+Topic: Requirements document refinement:
+
+The team reviewed a spreadsheet containing requirements for evaluating online delivery protocols, organized by Dominic.
+* Dominic: Shared his screen with the updated requirements document organized in columns: Level 1 (categories), requirements, additional information, and comments
+* Avneesh: Suggested using this meeting to refine the list since there weren't enough participants to achieve consensus
+* Dominic: Explained the high-level categories: general implementation, organization requirements, security, user experience, and remote support
+
+Conclusion:
+* The document structure was accepted with five main categories
+* The team would continue refining the requirements list for review at the next meeting
+
+Topic: Business rules requirements:
+
+Dominic explained several business rules that libraries often request as part of their implementation. He broke down business rules into four common requirements: 
+* Ability to grant/deny permission to copy content
+* Control of local bookshelf structure (e.g., sorting by recency or alphabetically)
+* Username/password format restrictions
+* Control of locally kept content amount
+
+Avneesh: Confirmed these were important considerations
+
+ Conclusion:
+* These business rules were accepted as valid requirements to include in the document
+
+Topic: Content acquisition and lending modes:
+
+The team discussed different modes of content delivery that need to be supported.
+* Dominic: Explained the difference between acquisition mode (content kept forever) and lending mode (content must be returned)
+* Dominic: Noted that acquisition doesn't necessarily involve financial transactions (e.g., Bookshare model)
+* Avneesh: Agreed with the distinction
+
+Conclusion:
+* Both acquisition and lending modes should be supported
+* Content type independence is essential (supporting EPUB3 and future formats)
+
+Topic: Client-server communication performance and accessibility metadata:
+
+The group discussed the importance of efficient communication between clients and servers. Accessibility metadata was also discussed.
+* Didier: Raised concerns about the current DODP implementation requiring too many calls to the backend
+* Avneesh: Mentioned a W3C discussion about internet on the moon in 2030, noting current internet protocols make too many client-server calls
+* Dominic: Acknowledged this is a real issue in countries with limited international internet access
+
+Conclusion:
+
+* Added "client-server communication performance" as a requirement
+* Specified the need to limit the number of exchanges required to achieve tasks
+
+* George: Emphasized the need for accessibility metadata as required by EAA and defined in Accessibility Guidelines 2.0
+* George: Mentioned specific metadata like alt text, extended descriptions, and MathML support
+* Avneesh: Confirmed there is accessibility metadata for various content types (audio-only, full text, tactile publication)
+* Dominic: Noted this helps users find content that matches their abilities and tools
+
+Conclusion 
+
+* Added support for accessibility metadata as a requirement
+* Referenced Accessibility Guidelines 2.0 as the standard to follow
+
+Topic: Multi-library credential management:
+
+The team discussed how to handle user credentials for multiple libraries, particularly in aggregator scenarios.
+* Dipendra: Described a use case where a national library shows search results from multiple sources (e.g., Bookshare) and needs to store user credentials for those services
+* George: Noted this relates to federated search and raised questions about the scope
+* Avneesh: Suggested focusing only on the secure sharing of credentials with the aggregator library
+* Dominic: Questioned whether this belongs in the protocol or is an implementation detail
+
+Conclusion 
+
+Added two requirements to the organization section: 
+* Discover which libraries are supported by an aggregator
+* Allow users to submit credentials to libraries for storage and use with other services
+
+Topic: Security requirements:
+
+The team reviewed and expanded security-related requirements.
+* Dominic: Listed authentication methods (username/password, OAuth2)
+* George: Suggested adding multi-factor authentication as a requirement, noting it's required for Hathie Trust
+* George: Mentioned the need for devices to store multiple keys from different libraries
+* Avneesh: Noted that LCP works with public-private keys, the public one is on the device.
+
+Conclusion:
+* Added multi-factor authentication as a requirement
+* Added requirement for devices to store multiple keys from different sources
+* Maintained requirements for DRM-protected content, key exchange, and watermarked content
+
+Topic: User experience requirements:
+
+The team reviewed user experience requirements including customization, search, and content filtering.
+* Dominic: Listed requirements like dynamic menus, text/voice search, online bookshelf options
+* Dipendra: Asked about filtering content based on user capabilities (e.g., not showing audio content to braille display users)
+* Didier: Suggested adding the ability for user agents to declare their capabilities to the server
+
+Conclusion 
+* Added requirement for user agents to declare their capabilities
+* Maintained requirements for bookmarks, teacher-assigned reading, contextual browsing
+* Added clarification about reporting errors through multiple methods (text, audio, one-button)
+
+Topic: Next steps:
+
+The team discussed how to proceed with finalizing the requirements list and evaluating solutions.
+* Dominic: Suggested sending the updated document to the whole group for review
+* Avneesh: Agreed that prioritization would be the next step
+* Dominic: Mentioned evaluating DODP, OPDS, and other solutions against the requirements
+* Dominic: Expressed concern about libraries developing their own APIs outside established standards
+
+Conclusion 
+* The updated document would be circulated for review
+* The next meeting would focus on finalizing the list and beginning evaluation of different solutions
+
+Topic: Action items:
+* Dominic: Send email with link to the updated requirements document for review by the whole group
+* Dominic: Add explanation about client-server communication performance in the document
+* Dominic: Review and potentially merge the "lack of metadata in some operations" item with server performance
+* Dominic: Prepare for discussion about prioritizing requirements at the next meeting
+* All participants: Review the updated requirements document and provide comments before the next meeting
+* All participants: Consider which solutions should be evaluated against the requirements (DODP, OPDS, Bookshare API, etc.)
+
 ## Meeting held on October 21, 2025
 
 

@@ -1,4 +1,52 @@
 
+## Meeting held on November 18, 2025
+
+Topic: Requirements list review and next steps:
+* Dominic: Expressed disappointment about not receiving feedback on the requirements list that was previously circulated
+* Richard: Suggested moving forward rather than reviewing the entire list again, as it was already about 90% complete
+* Didier: Proposed writing use cases to detail the requirements and cross-link with reading app requirements
+* Avneesh: Recommended improving language and understandability of existing features, identifying unclear requirements which should be improved through use cases, and then seeking broader feedback
+
+Conclusion:
+* The team agreed to move forward with expanding the descriptions of requirements rather than reviewing the list again
+* The focus will be on making requirements clearer for broader community feedback
+
+Topic: Assignment of responsibilities for requirements expansion:
+* Richard: Volunteered to work on the user experience section (rows 40-52)
+* Didier: Offered to handle the security section
+* Avneesh: Volunteered to take any section except business rules
+* Dominic: Took implementation section and business rules
+* George: Agreed to work on remote support section
+
+Conclusion:
+* Work was divided among five volunteers with specific sections assigned to each person
+* Each person will review and improve the requirement titles and add 2-3 sentence descriptions
+
+Topic: Timeline and deadlines:
+
+* Avneesh: Initially proposed completing the work by Friday (this week) to allow circulation to the DAISY community before Christmas holidays
+* Richard: Mentioned having about 3 weeks of working time before year-end
+* Didier: Indicated Friday would not be feasible due to other meetings
+* Dominic: Noted it would be tight but possible if everyone else could meet the Friday deadline
+
+Conclusion:
+* The team agreed on Wednesday, November 26th as the deadline for completing the expanded requirements
+* The document will be circulated to the DAISY board and membership around December 1st with the expectation of getting feedback before mid of December, when people start to leave for holidays.
+
+Topic: Document format and collaboration approach:
+* Dominic: Asked whether Google Sheets was the best format for expanding descriptions
+* Didier: Suggested using markdown and a GitHub repository
+* Avneesh: Confirmed GitHub would work for accessibility but proposed continuing with the spreadsheet for now and moving to wiki couple of days before we make it final.
+* Richard: Asked about the format for consistency (short heading and explanation)
+
+Conclusion:
+* The team will continue using Google Sheets for collaborative editing
+* A new column will be added for descriptions/explanations
+* The document will be moved to a wiki on GitHub toward the end of next week when the draft is ready
+
+Next meeting will be on December 2, 2025, at 15 UTC
+
+
 ## Meeting held on November 4, 2025
 
 Topic: Requirements document refinement:

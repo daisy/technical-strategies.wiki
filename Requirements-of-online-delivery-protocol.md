@@ -3,7 +3,7 @@
 ## Based on open source technology
 Stakeholders want to ensure that the required technology would be based on proprietary components that might limit the development of multiple solutions.
 ## No technologies requiring royalties
-Stakeholders want to ensure that user agents can be developed at affordable costs and open to all developpers.
+Stakeholders want to ensure that Reading Systems can be developed at affordable costs and open to various developpers.
 ## Investment required to update
 Stakeholders want to ensure that the selected solution can be afforded by all. Migration costs could hinder the transition / adoption.
 # Implementation
@@ -21,7 +21,7 @@ Users and Librairies wants to get information regarding the results of search or
 In countries where there is more thamn one oficial language, users want to be able to use the service in their own language.
 # Organization requirements
 ## Allow libraries to grant permission to copy content
-Librairies need a way to inform the user agent whether the content can be copied by the end users.
+Librairies need a way to inform the Reading Systems whether the content can be copied by the end users.
 ## Allow libraries to control the structure of the local bookshelf
 Librairies want to be able to provide guidelines on how the content should be presented to the end users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
 ## Allow libraries to indicate the type of user name and password
@@ -39,11 +39,11 @@ Libraries want to allow their users to be able to download content to allow read
 ## Support streaming
 Libraries want to allow their users to be able to stream content to allow reading without having to go through the download process.
 ## Libraries should be able to send notifications to users
-Libraries need a way to communicate important information to users—such as new book availability, account issues, service updates, or messages related to loans. This feature ensures that user devices or reading apps can receive and display these notifications.
+Libraries need a way to communicate important information to users—such as new book availability, account issues, service updates, or messages related to loans. This feature ensures that Reading Systems can receive and display these notifications.
 ## Support for optional or mandatory user acknowledgment of notifications
 Some notifications, like overdue reminders, or critical alerts may require the user to confirm that they have read the message. This feature allows libraries to send messages that users must acknowledge before continuing to use the service.
 ## Ability to present Terms of Service and capture the required user acceptance
-For accessing a library’s services, users may need to accept legal or policy agreements. This feature ensures that reading apps or devices can display the library’s Terms of Service and record that the user has agreed to them.
+For accessing a library’s services, users may need to accept legal or policy agreements. This feature ensures that Reading Systems can display the library’s Terms of Service and record that the user has agreed to them.
 ## Support for content expiration, including reminders or automatic removal
 In lending models, borrowed books may expire after a set period. The protocol should allow devices to receive information about expiration dates and handle them appropriately—by reminding users when a book is about to expire, or automatically removing content when the loan period ends. in some cases to free a digital copy.
 ## Support accessibility metadata for the content/publications
@@ -71,7 +71,7 @@ All trafic should go over HTTPS
 ## DRM protected contents possible
 Content exchanged can be protected by DRM
 ## Key exchanges should be possible
-The API should allow key exchange so that encrypted books can be decrypted by the reading application.
+The API should allow key exchange so that encrypted books can be decrypted by the Reading System.
 ## Device should able to saved key information
 Users wants to be able to acquire and keep any DRM objects required for more than one library.
 ## Watermarked content should be possible
@@ -101,7 +101,7 @@ It should be possible for a user to browse the collection based on results from 
 It should be possible for a Reading System to obtain metadata about a title from the Service Provider before selecting the title or downloading it.
 ## Ability control the amount of data 
 It should be possible for a Reading System to constrain how much information is returned by queries submitted to the Service Provider.
-## User agent ability to declare its capabilities
+## Reading Systems ability to declare its capabilities
 It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the user.
 # Remote support
 ## Get assistance

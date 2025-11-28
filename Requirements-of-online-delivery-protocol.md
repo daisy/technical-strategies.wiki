@@ -14,9 +14,9 @@ End users want to be able to use a library on multiple types of devices with var
 ## Performance concerns
 End users want to be able to use a library on multiple types of devices with various performance level
 ## Server performance
-Libraries wants to operate the service at a reasonable cost
+Libraries want to operate the service at a reasonable cost
 ## Include meta data with results
-End Users and Librairies wants to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
+End Users and Librairies want to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
 ## Internationalisation
 In countries where there is more thamn one oficial language, End Users want to be able to use the service in their own language.
 # Organization requirements

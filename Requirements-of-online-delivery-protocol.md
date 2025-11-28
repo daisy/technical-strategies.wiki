@@ -16,42 +16,42 @@ End users want to be able to use a library on multiple types of devices with var
 ## Server performance
 Libraries wants to operate the service at a reasonable cost
 ## Include meta data with results
-Users and Librairies wants to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
+End Users and Librairies wants to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
 ## Internationalisation
-In countries where there is more thamn one oficial language, users want to be able to use the service in their own language.
+In countries where there is more thamn one oficial language, End Users want to be able to use the service in their own language.
 # Organization requirements
 ## Allow libraries to grant permission to copy content
-Librairies need a way to inform the Reading Systems whether the content can be copied by the end users.
+Librairies need a way to inform the Reading Systems whether the content can be copied by the End Users.
 ## Allow libraries to control the structure of the local bookshelf
-Librairies want to be able to provide guidelines on how the content should be presented to the end users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
-## Allow libraries to indicate the type of user name and password
+Librairies want to be able to provide guidelines on how the content should be presented to the End Users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
+## Allow libraries to indicate the type of user names and passwords
 Librairies want to be able to indicate the style of user names and passwords so the login prompts can be customised.
 ## Allow libraries to control the amount of content to be kept locally
-Libraries want to be able to limit the amount of content a user can download when the device if configured in automatic mode.
+Libraries want to be able to limit the amount of content an End Users can download when the device if configured in automatic mode.
 ## Support Acquisition mode
-Libraries want to be able to distrubte content that the users can keep without the need to return it.
+Libraries want to be able to distrubte content that the End Userscan keep without the need to return it.
 ## Support Lending mode
-Librairies want to be able to distribute content that the users must return after reading. This could be to manage a number of digital copies or trigger the issuance of a new book.
+Librairies want to be able to distribute content that the End Users must return after reading. This could be to manage a number of digital copies or trigger the issuance of a new book.
 ## Content type independence
 Librairies want to be able to send any kind of digital content and be ready for future content types that may not exist yet. That implies that the information about the content like metadata should be provided through the protocol and not rely on the content format.
 ## Support download
-Libraries want to allow their users to be able to download content to allow reading when not connected tothe internet
+Libraries want to allow their End Users to be able to download content to allow reading when not connected tothe internet
 ## Support streaming
-Libraries want to allow their users to be able to stream content to allow reading without having to go through the download process.
-## Libraries should be able to send notifications to users
-Libraries need a way to communicate important information to users—such as new book availability, account issues, service updates, or messages related to loans. This feature ensures that Reading Systems can receive and display these notifications.
-## Support for optional or mandatory user acknowledgment of notifications
-Some notifications, like overdue reminders, or critical alerts may require the user to confirm that they have read the message. This feature allows libraries to send messages that users must acknowledge before continuing to use the service.
-## Ability to present Terms of Service and capture the required user acceptance
-For accessing a library’s services, users may need to accept legal or policy agreements. This feature ensures that Reading Systems can display the library’s Terms of Service and record that the user has agreed to them.
+Libraries want to allow their End Users to be able to stream content to allow reading without having to go through the download process.
+## Libraries should be able to send notifications to End Users
+Libraries need a way to communicate important information to End Users—such as new book availability, account issues, service updates, or messages related to loans. This feature ensures that Reading Systems can receive and display these notifications.
+## Support for optional or mandatory End Users acknowledgment of notifications
+Some notifications, like overdue reminders, or critical alerts may require the End User to confirm that they have read the message. This feature allows libraries to send messages that End Users must acknowledge before continuing to use the service.
+## Ability to present Terms of Service and capture the required End User acceptance
+For accessing a library’s services, End User may need to accept legal or policy agreements. This feature ensures that Reading Systems can display the library’s Terms of Service and record that the End User has agreed to them.
 ## Support for content expiration, including reminders or automatic removal
-In lending models, borrowed books may expire after a set period. The protocol should allow devices to receive information about expiration dates and handle them appropriately—by reminding users when a book is about to expire, or automatically removing content when the loan period ends. in some cases to free a digital copy.
+In lending models, borrowed books may expire after a set period. The protocol should allow devices to receive information about expiration dates and handle them appropriately—by reminding End Users when a book is about to expire, or automatically removing content when the loan period ends. in some cases to free a digital copy.
 ## Support accessibility metadata for the content/publications
-Accessible books may provide different ways of reading like text-only, audio books, audio synchronized with text, and may contain features such as alternative text, extended descriptions, MathML etc. This information is provided through accessibility metadata. The protocol need to support the accessibility metadata so that the users—especially people with disabilities can easily determine whether a book meets their accessibility needs.
-## The system should allow users to discover multiple libraries through a single aggregated access service
-Instead of manually configuring each library one by one, users could access a central service that lists all participating libraries, where each participating library has provided the user its own credentials.
-## The protocol should allow users to submit credentials provided by different libraries to a aggregated access service
-This feature would allow a user’s authentication information to be securely shared by an aggregated access service, so the user does not need to enter their username and password repeatedly for each library. We need to evaluate security concerns with this feature.
+Accessible books may provide different ways of reading like text-only, audio books, audio synchronized with text, and may contain features such as alternative text, extended descriptions, MathML etc. This information is provided through accessibility metadata. The protocol need to support the accessibility metadata so that the End Users—especially people with disabilities can easily determine whether a book meets their accessibility needs.
+## The system should allow End Users to discover multiple libraries through a single aggregated access service
+Instead of manually configuring each library one by one, End Users could access a central service that lists all participating libraries, where each participating library has provided the End User its own credentials.
+## The protocol should allow End Users to submit credentials provided by different libraries to a aggregated access service
+This feature would allow a End Users’ authentication information to be securely shared by an aggregated access service, so the End Users does not need to enter their username and password repeatedly for each library. We need to evaluate security concerns with this feature.
 # Security
 ## Library content access should be secured
 Access to publications should be secured so only registered readers can access them
@@ -73,44 +73,44 @@ Content exchanged can be protected by DRM
 ## Key exchanges should be possible
 The API should allow key exchange so that encrypted books can be decrypted by the Reading System.
 ## Device should able to saved key information
-Users wants to be able to acquire and keep any DRM objects required for more than one library.
+End Users want to be able to acquire and keep any DRM objects required for more than one library.
 ## Watermarked content should be possible
 It should be possible to watermark a publication shared with a reader so that its content can be traced back to the original reader.
-# User experience
+# End User experience
 ## Dynamic Menus
-It should be possible for the Service Provider to define menu options for the Reading System to present to the user.
+It should be possible for the Service Provider to define menu options for the Reading System to present to the End Users.
 ## Text search
 It should be possible for a Reading System to submit a text search query to the Service Provider and receive the results.
 ## Voice search
 It should be possible for a Reading System to submit a voice search query to the Service Provider and receive the results.
 ## Online Bookshelf
-It should be possible for user to have a bookshelf of titles with the Service Provider, to select and read their chosen titles.
+It should be possible for End Users to have a bookshelf of titles with the Service Provider, to select and read their chosen titles.
 ## Predefined lists 
 It should be possible for the Reading System to obtain from the Service Provider predefined lists such as most popular and most recent.
 ## Automatic mode (push model)
-It should be possible for the Service Provider to push content to a user's Reading System.
+It should be possible for the Service Provider to push content to an End User's Reading System.
 ## Manual mode (pull model)
-It should be possible for a user's Reading System to request content from their Service Provider.
+It should be possible for an End User's Reading System to request content from their Service Provider.
 ## Storage of reading position, bookmarks and more
-It should be possible for a user's reading position, bookmarks, highlights and notes to be stored with the service provider.
+It should be possible for an End Users's reading position, bookmarks, highlights and notes to be stored with the service provider.
 ## Teacher assigned readings
-It should be possible for titles to be assigned to a user's bookshelf  by a third-party such as a teacher.
+It should be possible for titles to be assigned to an End Users's bookshelf  by a third-party such as a teacher.
 ## Contextual browsing
-It should be possible for a user to browse the collection based on results from a search.
+It should be possible for a End Users to browse the collection based on results from a search.
 ## Metadata information
 It should be possible for a Reading System to obtain metadata about a title from the Service Provider before selecting the title or downloading it.
 ## Ability control the amount of data 
 It should be possible for a Reading System to constrain how much information is returned by queries submitted to the Service Provider.
 ## Reading Systems ability to declare its capabilities
-It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the user.
+It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the End Users.
 # Remote support
 ## Get assistance
-End users must be able to access assistance through multiple accessible modes, including text messaging, live chat, email, and telephone support, to ensure inclusive and flexible communication. 
+End Users must be able to access assistance through multiple accessible modes, including text messaging, live chat, email, and telephone support, to ensure inclusive and flexible communication. 
 ## Push configuration
 A library can push or update a configuration on a device by sending a structured payload through a secure communication channel, allowing the device to automatically apply new settings without manual intervention. This ensures consistent, centralized management and seamless updates across multiple devices.
 ## Technical support information
-The device includes built‑in guidance on how to access technical support, ensuring help is always at hand. This same information is also provided in accessible documentation, making it easy for all users to find and use support resources independently.
-## User able to report error to the library
-End users can report issues directly through the system’s reporting tool, which prompts them to enter the content ID along with details of the exact location where the error occurs. They should also provide a clear description of the nature of the issue, such as incorrect metadata, missing catalog entries, or bookshelf access errors. This ensures that the support team can quickly identify, track, and resolve the problem with precision.
-## Library error reporting to the user
-Libraries have a responsibility to keep end users informed about issues that affect access to services, such as planned outages, system maintenance, or unexpected disruptions. Clear communication also extends to account-related information, including due dates, fines, or policy updates. To ensure reliability, the user’s device must directly support these communications so that important notices are delivered promptly and without interruption.
+The device includes built‑in guidance on how to access technical support, ensuring help is always at hand. This same information is also provided in accessible documentation, making it easy for all End Users to find and use support resources independently.
+## End Users able to report error to the library
+End Users can report issues directly through the system’s reporting tool, which prompts them to enter the content ID along with details of the exact location where the error occurs. They should also provide a clear description of the nature of the issue, such as incorrect metadata, missing catalog entries, or bookshelf access errors. This ensures that the support team can quickly identify, track, and resolve the problem with precision.
+## Library error reporting to the End Users
+Libraries have a responsibility to keep End Users informed about issues that affect access to services, such as planned outages, system maintenance, or unexpected disruptions. Clear communication also extends to account-related information, including due dates, fines, or policy updates. To ensure reliability, the End User's device must directly support these communications so that important notices are delivered promptly and without interruption.

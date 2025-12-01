@@ -7,9 +7,9 @@ To provide feedback, please open an [issue](https://github.com/daisy/technical-s
 
 ## General
 ### Based on open source technology
-Stakeholders want to ensure that the required technology would be based on proprietary components that might limit the development of multiple solutions.
+Stakeholders want to ensure that the required technology would not be based on proprietary components that might limit the development of multiple solutions.
 ### No technologies requiring royalties
-Stakeholders want to ensure that Reading Systems can be developed at affordable costs and open to various developpers.
+Stakeholders want to ensure that Reading Systems can be developed at affordable costs and open to various developers.
 ### Investment required to update
 Stakeholders want to ensure that the selected solution can be afforded by all. Migration costs could hinder the transition / adoption.
 ## Implementation
@@ -20,28 +20,28 @@ End users want to be able to use a library on multiple types of devices with var
 ### Performance concerns
 End users want to be able to use a library on multiple types of devices with various performance level
 ### Server performance
-Libraries want to operate the service at a reasonable cost
+Libraries want to operate the service at a reasonable cost. For example, reducing number of calls to server and increasing payload in each call improves efficiency and reduces the cost.
 ### Include meta data with results
-End Users and Librairies want to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
-### Internationalisation
-In countries where there is more thamn one oficial language, End Users want to be able to use the service in their own language.
+End Users and libraries want to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
+### Internationalization
+In countries where there is more than one oficial language, End Users want to be able to use the service in their own language.
 ## Organization requirements
 ### Allow libraries to grant permission to copy content
-Librairies need a way to inform the Reading Systems whether the content can be copied by the End Users.
+Libraries need a way to inform the Reading Systems whether the content can be copied by the End Users.
 ### Allow libraries to control the structure of the local bookshelf
-Librairies want to be able to provide guidelines on how the content should be presented to the End Users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
+Libraries want to be able to provide guidelines on how the content should be presented to the End Users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
 ### Allow libraries to indicate the type of user names and passwords
-Librairies want to be able to indicate the style of user names and passwords so the login prompts can be customised.
+Libraries want to be able to indicate the style of user names and passwords so the login prompts can be customised.
 ### Allow libraries to control the amount of content to be kept locally
 Libraries want to be able to limit the amount of content an End Users can download when the device if configured in automatic mode.
 ### Support Acquisition mode
-Libraries want to be able to distrubte content that the End Userscan keep without the need to return it.
+Libraries want to be able to distribute content that the End Users can keep without the need to return it.
 ### Support Lending mode
-Librairies want to be able to distribute content that the End Users must return after reading. This could be to manage a number of digital copies or trigger the issuance of a new book.
+Libraries want to be able to distribute content that the End Users must return after reading. This could be to manage a number of digital copies or trigger the issuance of a new book.
 ### Content type independence
 Librairies want to be able to send any kind of digital content and be ready for future content types that may not exist yet. That implies that the information about the content like metadata should be provided through the protocol and not rely on the content format.
 ### Support download
-Libraries want to allow their End Users to be able to download content to allow reading when not connected tothe internet
+Libraries want to allow their End Users to be able to download content to allow reading when not connected to the internet
 ### Support streaming
 Libraries want to allow their End Users to be able to stream content to allow reading without having to go through the download process.
 ### Libraries should be able to send notifications to End Users

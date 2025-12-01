@@ -2,7 +2,7 @@
 
 The DAISY Technical Strategies Forum has prepared the first draft of the requirements for the next-generation protocol for delivering accessible content, and we are inviting the broader DAISY community to review it, and provide your feedback. Please read the draft and tell us if we’ve missed any requirements that are important to you, or if there are items you’d like us to clarify, expand, or refine.
 
-To provide feedback, please open an [issue](https://github.com/daisy/technical-strategies/issues) in the project’s GitHub repository or email us at (__).
+To provide feedback, please open an [issue](https://github.com/daisy/technical-strategies/issues) in the project’s GitHub repository or email us at (Dominic.labbe@humanware.com).
 
 
 ## General

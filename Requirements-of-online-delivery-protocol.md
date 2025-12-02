@@ -6,33 +6,34 @@ To provide feedback, please open an [issue](https://github.com/daisy/technical-s
 
 
 ## General
-### Based on open source technology
+### Based on open source technology (Must)
 Stakeholders want to ensure that the required technology would not be based on proprietary components that might limit the development of multiple solutions.
-### No technologies requiring royalties
+### No technologies requiring royalties (Must)
 Stakeholders want to ensure that Reading Systems can be developed at affordable costs and open to various developers.
-### Investment required to update
+### Investment required to update (Should)
 Stakeholders want to ensure that the selected solution can be afforded by all. Migration costs could hinder the transition / adoption.
 ## Implementation
-### No browser required
+### No browser required (TBD)
+DL: To rework to include options including that not having browser should not be disqualifiying
 End users want to be able to use a library on multiple types of devices including those without a browser. This might put constraints on certain authorization schemes that require using a browser.
-### Multi platforms support
-End users want to be able to use a library on multiple types of devices with various types and operating systems.
-### Performance concerns
+### Multi platforms support (Must)
+End users want to be able to use a library on multiple types of devices with various types of operating systems.
+### Performance concerns (Should)
 End users want to be able to use a library on multiple types of devices with various performance level
-### Server performance
+### Server performance (Should)
 Libraries want to operate the service at a reasonable cost. For example, reducing number of calls to server and increasing payload in each call improves efficiency and reduces the cost.
-### Include meta data with results
+### Include meta data with results (Must)
 End Users and libraries want to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
-### Internationalization
-In countries where there is more than one oficial language, End Users want to be able to use the service in their own language.
-## Organization requirements
-### Allow libraries to grant permission to copy content
+### Internationalization (Must)
+In countries where there is more than one official language, End Users want to be able to use the service in their own language.
+## Organization requirements 
+### Allow libraries to indicate permission to copy content (Could)
 Libraries need a way to inform the Reading Systems whether the content can be copied by the End Users.
-### Allow libraries to control the structure of the local bookshelf
+### Allow libraries to control the structure of the local bookshelf (Could)
 Libraries want to be able to provide guidelines on how the content should be presented to the End Users. For example, a library may want to have the newspapers in chronological order but novels in alphabetical order.
-### Allow libraries to indicate the type of user names and passwords
+### Allow libraries to indicate the type of user names and passwords (Could)
 Libraries want to be able to indicate the style of user names and passwords so the login prompts can be customised.
-### Allow libraries to control the amount of content to be kept locally
+### Allow libraries to control the amount of content to be kept locally (Could)
 Libraries want to be able to limit the amount of content an End Users can download when the device if configured in automatic mode.
 ### Support Acquisition mode
 Libraries want to be able to distribute content that the End Users can keep without the need to return it.

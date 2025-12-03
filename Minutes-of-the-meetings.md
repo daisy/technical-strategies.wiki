@@ -1,4 +1,120 @@
 
+## Meeting held on December 2, 2025
+
+Topic: Prioritization methodology
+* Avneesh: Suggested establishing a vocabulary for prioritization so everyone is on the same page
+* Dominic: Proposed using "mandatory, nice to have, and optional" from his professional experience
+* Richard: Suggested using MoSCoW (Must have, Should have, Could have, Won't have)
+
+Conclusion:
+* The group agreed to use the MoSCoW method for prioritizing requirements
+
+Topic: Feedback collection timeline:
+* Avneesh: Proposed setting December 15th as the deadline for feedback, with a reminder email to be sent the following Monday
+* Avneesh: Suggested not waiting for feedback to begin prioritizing the most important features
+* George: Agreed with Avneesh's approach
+
+Conclusion:
+* December 15th was set as the deadline for feedback
+* The group decided to proceed with prioritization without waiting for all feedback
+
+Topic: General requirements:
+* Dominic: Presented three general requirements: open source technology, no royalty requirements, and investment required to update
+* Avneesh: Emphasized that open source and no royalty requirements are "no-brainers" and very important
+*Richard: Noted that transition costs should not be prohibitive
+
+Conclusion:
+* Open source technology: Must have
+* No technology requiring royalties: Must have
+* Investment required to update: Should have (harder to quantify but important as a guideline)
+
+Topic: Browser requirements:
+* Dominic: Presented the requirement that no browser should be required, as many devices don't have browser capabilities
+* George: Asked about devices like Victor Reader Stream and their browser capabilities
+* Hadrien: Cautioned against limiting options, noting that authentication schemes often work differently with/without browsers
+* Richard: Clarified that the requirement means a browser shouldn't be mandatory, not that browser-based solutions shouldn't exist
+* Hadrien: Noted some countries have security laws that might require browser-based authentication
+* Avneesh: Suggested rephrasing to support both browser and non-browser options
+
+Conclusion :
+* The group agreed to rewrite the requirement to clarify that the protocol should support both browser and non-browser options
+* The requirement needs further discussion and refinement
+
+Topic: Multi-platform support and performance
+* Dominic: Presented requirements for multi-platform support and performance considerations
+* Hadrien: Asked about specific device capabilities and limitations that should be considered
+* Didier: Noted that some hardware players don't have screens, only audio outputs
+* Dominic: Clarified that multi-platform meant not being tied to specific hardware/software solutions
+
+Conclusion :
+* Multi-platform support: Must have
+* Performance considerations: Should have (as a guideline rather than a binary requirement)
+* The group recognized the need for an additional requirement regarding UI flexibility
+
+Topic: Metadata requirements
+* Dominic: Presented the requirement for including metadata with results
+* Didier: Connected this to the server performance requirement, noting that including metadata reduces the need for multiple server calls
+* Avneesh: Questioned whether this should be a "must" requirement
+* Hadrien: Agreed it should be a "must"
+
+Conclusion:
+* Including metadata with results: Must have
+
+Topic: Internationalization
+* Dominic: Presented the requirement for internationalization
+* Avneesh: Emphasized this is a "must" from DAISY's perspective
+* Hadrien: Clarified this is about protocol capabilities, not forcing libraries to support multiple languages
+
+Conclusion:
+* Internationalization support: Must have
+
+Topic: Content copying permissions
+* Dominic: Explained libraries need a way to inform reading systems whether content can be copied
+* Hadrien: Argued this is a DRM-level feature rather than a protocol feature
+* George: Suggested it's about not making copying easy rather than strict enforcement
+* Michi: Noted DRM could be problematic for accessibility
+* Hadrien: Suggested this should be treated as a hint rather than enforcement
+
+Conclusion:
+* Allow libraries to indicate (not enforce) copying permissions: Could have
+* The group agreed to reword from "grant permission" to "indicate permission"
+
+Topic: Bookshelf structure control
+* Dominic: Presented the requirement for libraries to control bookshelf structure
+* Hadrien: Questioned how this would be enforced, especially with a single bookshelf
+* Dominic: Explained some libraries want different sorting for different content types (e.g., newspapers chronologically, books alphabetically)
+* George: Suggested introducing a sub-bookshelf concept and including journals
+* Hadrien: Noted this raises questions about content organization at the local level
+
+Conclusion:
+* Allow libraries to control bookshelf structure: Could have
+* The requirement needs further clarification about implementation
+
+Topic: Username and password type indication
+* Dominic: Explained libraries want to indicate username/password format to customize login experience
+* Hadrien: Added that length control and specific types (like email) are also common requests
+
+Conclusion:
+* Allow libraries to indicate username/password type: Could have
+Content download limits
+
+Topic: Discussion about controlling automatic downloads.
+* Dominic: Presented the requirement for libraries to control how much content is downloaded automatically
+* Hadrien: Noted this can only be a hint and raised questions about implementation details
+* Dominic: Clarified this is for automatic mode only, not preventing manual downloads
+
+Conclusion:
+* Allow libraries to control automatic download amounts: Could have
+
+Action items
+* Dominic: Save and update the prioritized requirements discussed in the meeting
+* Dominic: Rewrite the browser requirement to clarify support for both browser and non-browser options
+* Dominic: Mark requirements with his initials and proposals for those not fully discussed
+* Dominic: Consider adding a requirement about UI flexibility
+* Avneesh: Send a reminder email about feedback on the following Monday with deadline of December 15.
+* All participants: Continue prioritizing features between meetings
+
+
 ## Meeting held on November 18, 2025
 
 Topic: Requirements list review and next steps:

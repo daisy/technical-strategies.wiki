@@ -1,6 +1,9 @@
 
 ## Meeting held on December 2, 2025
 
+The [requirements of online delivery protocol](https://github.com/daisy/technical-strategies/wiki/Requirements-of-online-delivery-protocol) were discussed and prioritized.
+
+
 Topic: Prioritization methodology
 * Avneesh: Suggested establishing a vocabulary for prioritization so everyone is on the same page
 * Dominic: Proposed using "mandatory, nice to have, and optional" from his professional experience

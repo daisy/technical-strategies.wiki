@@ -35,34 +35,39 @@ Libraries want to be able to provide guidelines on how the content should be pre
 Libraries want to be able to indicate the style of user names and passwords so the login prompts can be customised.
 ### Allow libraries to control the amount of content to be kept locally (Could)
 Libraries want to be able to limit the amount of content an End Users can download when the device if configured in automatic mode.
-### Support Acquisition mode
+### Support Acquisition mode (Must)
 Libraries want to be able to distribute content that the End Users can keep without the need to return it.
-### Support Lending mode
+### Support Lending mode (Must)
 Libraries want to be able to distribute content that the End Users must return after reading. This could be to manage a number of digital copies or trigger the issuance of a new book.
-### Content type independence
+### Content type independence (Must)
 Librairies want to be able to send any kind of digital content and be ready for future content types that may not exist yet. That implies that the information about the content like metadata should be provided through the protocol and not rely on the content format.
-### Support download
+### Support download (Must)
 Libraries want to allow their End Users to be able to download content to allow reading when not connected to the internet
-### Support streaming
+### Support streaming (Must)
 Libraries want to allow their End Users to be able to stream content to allow reading without having to go through the download process.
-### Libraries should be able to send notifications to End Users
+### Libraries should be able to send notifications to End Users (Must)
 Libraries need a way to communicate important information to End Users—such as new book availability, account issues, service updates, or messages related to loans. This feature ensures that Reading Systems can receive and display these notifications.
-### Support for optional or mandatory End Users acknowledgment of notifications
+### Support for optional or mandatory End Users acknowledgment of notifications (Should)
 Some notifications, like overdue reminders, or critical alerts may require the End User to confirm that they have read the message. This feature allows libraries to send messages that End Users must acknowledge before continuing to use the service.
-### Ability to present Terms of Service and capture the required End User acceptance
+### Ability to present Terms of Service and capture the required End User acceptance (Should)
 For accessing a library’s services, End User may need to accept legal or policy agreements. This feature ensures that Reading Systems can display the library’s Terms of Service and record that the End User has agreed to them.
-### Support for content expiration, including reminders or automatic removal
+DL: Add comments that needs ot be there but maybe through the authentification
+### Support for content expiration, including reminders or automatic removal (Should as reminder, Could as enforcement) 
 In lending models, borrowed books may expire after a set period. The protocol should allow devices to receive information about expiration dates and handle them appropriately—by reminding End Users when a book is about to expire, or automatically removing content when the loan period ends. in some cases to free a digital copy.
-### Support accessibility metadata for the content/publications
+### Support accessibility metadata for the content/publications (Must)
 Accessible books may provide different ways of reading like text-only, audio books, audio synchronized with text, and may contain features such as alternative text, extended descriptions, MathML etc. This information is provided through accessibility metadata. The protocol need to support the accessibility metadata so that the End Users—especially people with disabilities can easily determine whether a book meets their accessibility needs.
-### The system should allow End Users to discover multiple libraries through a single aggregated access service
+### The system should allow End Users to discover multiple libraries through a single aggregated access service (Could)
 Instead of manually configuring each library one by one, End Users could access a central service that lists all participating libraries, where each participating library has provided the End User its own credentials.
-### The protocol should allow End Users to submit credentials provided by different libraries to a aggregated access service
+### The protocol should allow End Users to submit credentials provided by different libraries to a aggregated access service (Out of scope, part of service maybe not the protocol)
 This feature would allow a End Users’ authentication information to be securely shared by an aggregated access service, so the End Users does not need to enter their username and password repeatedly for each library. We need to evaluate security concerns with this feature.
 ## Security
-### Library content access should be secured
+### Library content access could be secured (Must) 
 Access to publications should be secured so only registered readers can access them
-### Libraries want to use their existing authentication mechanisms to authenticate readers
+### Libraries want to use multiple autorisation schemes (Must)
+### Libraries want to be able to use schemes that do not require a browser/webview (Should)
+### Libraries want to be able to use schemes that follow current best practices (Should)
+
+### Libraries want to use their existing authentication mechanisms to authenticate readers 
 "Mechanisms can include
 * plain username/password
 * username / password with 2FA
@@ -75,22 +80,23 @@ Access to publications should be secured so only registered readers can access t
 * Basic auth
 * ...
 All trafic should go over HTTPS
-### DRM protected contents possible
+
+### DRM protected contents possible (Must)
 Content exchanged can be protected by DRM
-### Key exchanges should be possible
+### Key exchanges should be possible (Must)
 The API should allow key exchange so that encrypted books can be decrypted by the Reading System.
-### Device should able to saved key information
+### Device should able to saved key information (Out of scope, not protocol related)
 End Users want to be able to acquire and keep any DRM objects required for more than one library.
-### Watermarked content should be possible
+### Watermarked content should be possible (Must)
 It should be possible to watermark a publication shared with a reader so that its content can be traced back to the original reader.
 # End User experience
-#### Dynamic Menus
-It should be possible for the Service Provider to define menu options for the Reading System to present to the End Users.
-### Text search
+## Library defined interaction (Must)
+It should be possible for the Service Provider to define menu options for the Reading System to present to the End Users. For example, current DODP dynamic menus.
+### Text search (Must)
 It should be possible for a Reading System to submit a text search query to the Service Provider and receive the results.
-### Voice search
+### Voice search (Could)
 It should be possible for a Reading System to submit a voice search query to the Service Provider and receive the results.
-### Online Bookshelf
+### Online Bookshelf (Must)
 It should be possible for End Users to have a bookshelf of titles with the Service Provider, to select and read their chosen titles.
 ### Predefined lists 
 It should be possible for the Reading System to obtain from the Service Provider predefined lists such as most popular and most recent.

@@ -1,5 +1,5 @@
 
-## Meeting held on December 18, 2025
+## Meeting held on December 16, 2025
 
 Topic: Email feedback on protocol requirements
 * Dominic: Received three pieces of feedback, including from Korea and Andrew Furlong at Vision Australia. I had already sent feedback from Canada.

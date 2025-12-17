@@ -1,4 +1,167 @@
 
+## Meeting held on December 18, 2025
+
+Topic: Email feedback on protocol requirements
+* Dominic: Received three pieces of feedback, including from Korea and Andrew Furlong at Vision Australia. I had already sent feedback from Canada.
+* Avneesh: Expressed interest in the feedback and was particularly glad to know that Andrew Furlong has provided feedback.
+* Dominic: Indicated the feedback was supportive and constructive, and he will be putting it on wiki page.
+
+Topic: Support for acquisition and lending modes:
+* Dominic: Presented these as a pair of requirements and suggested they should be "must" items
+* No objections were raised by the group
+
+Conclusion 
+* Both acquisition mode and lending mode were categorized as "must" requirements
+
+Topic: Content type independence:
+* Dominic: Explained this as the ability to distribute any kind of content, including future formats
+* Dominic: Noted that metadata for content should be part of the protocol to avoid reliance on 
+
+Conclusion 
+* Content type independence was categorized as a "must" requirement
+
+Topic: Support for download and streaming:
+* Dominic: Presented these as paired requirements, noting that some libraries want download, some want streaming, and some want both
+* Dominic: Clarified that libraries wouldn't be forced to implement both, but the protocol should support either option
+
+Conclusion:
+* Support for both download and streaming was categorized as a "must" requirement
+
+Topic: Library notifications to end users
+* Dominic: Described notifications for new book availability, account issues, service updates, or loan-related messages
+* Avneesh: Agreed this was very important
+
+Conclusion:
+* Library notifications to end users was categorized as a "must" requirement
+
+Topic: End-user acknowledgement of notifications
+* Avneesh: Asked if there are messages that libraries need to know users have read and acknowledged
+* George: Suggested it's a "must" for legal purposes related to copyright
+* Richard: Questioned if it's supported in current protocols
+* Dominic: Distinguished between legal acknowledgements and informational notifications
+* George: Noted that legal acknowledgements typically happen during onboarding rather than on a book-by-book basis
+
+Conclusion 
+* End-user acknowledgement of notifications was categorized as a "should" requirement because we have separate requirement of accepting terms and conditions.
+
+Topic: Terms of service acceptance
+* Dominic: Described the ability to present terms of service and capture user acceptance
+* Richard: Initially thought this would be a "must" requirement
+* Dominic: Noted it might be addressed outside the protocol
+* Hadrien: Suggested this could be handled through authentication processes
+* Richard: Advocated for keeping it as a "should" to accommodate elderly users who might not 
+use web interfaces
+
+Conclusion:
+* Terms of service acceptance was categorized as a "should" requirement
+* A comment will be added explaining that this functionality must be implemented but may be done through authentication systems rather than the protocol itself
+
+Topic: Content expiration and removal
+* Dominic: Described support for content expiration, including reminders and automatic removal
+* Hadrien: Expressed concerns about enforcing expiration at the protocol level rather than DRM level
+* Hadrien: Raised concerns about losing annotations and bookmarks when content is removed
+* Dominic: Clarified this is more about helping users keep their bookshelves clean
+
+Conclusion:
+* Content expiration reminders categorized as a "should" requirement
+* Enforcement of expiration categorized as a "could" requirement
+* The requirement will be rephrased to clarify it's about information rather than enforcement
+
+Topic: Accessibility metadata
+* Dominic: Presented MUST for accessibility metadata for content publication
+* No objections were raised by the group
+
+Conclusion 
+* Support for accessibility metadata was categorized as a "must" requirement
+
+Topic: Library discovery and aggregation
+* Dominic: Described allowing users to discover multiple libraries through a single aggregated access service
+* Hadrien: Noted this would be very complicated to implement
+* Avneesh: Raised concerns about security issues and legal frameworks in different countries
+* Dominic: Suggested this might be more of a repository of libraries rather than a protocol feature
+
+Conclusion:
+* Library discovery was categorized as a "could" requirement
+* Submitting credentials to an aggregator service was marked as "out of scope" for the protocol
+
+Topic: Security requirements
+* Dominic: Presented "library content access should be secure"
+* Hadrien: Suggested rephrasing to "support for securing access"
+* Richard: Noted that not all content needs to be secured
+* Avneesh: Clarified that the protocol should support security features, but libraries can choose whether to use them
+
+Conclusion:
+* The requirement will be rephrased to clarify that the protocol must support security features, but their use is optional
+
+Topic: Authentication and authorization
+* Hadrien: Distinguished between authentication (verifying identity) and authorization (granting access)
+* Didier: Explained the intent was to avoid forcing libraries into specific authentication methods
+* Hadrien: Noted the protocol will need to define authorization schemes that are compatible with various authentication methods
+* Richard: Suggested focusing on high-level requirements rather than specific implementations
+* Dominic: Recalled that one trigger for this process was Norwegian libraries needing alternatives to username/password
+
+Conclusion:
+* The protocol must support multiple authorization schemes
+* The protocol should support schemes that don't require a browser/web view
+* The protocol should support schemes that follow current security best practices
+
+Topic: DRM and content protection
+* Dominic: Presented requirements for DRM-protected content and key exchange
+* Hadrien: Noted that some DRM schemes might not use key exchange
+* Dominic: Clarified that the protocol should allow key exchange, but libraries aren't required to use it
+
+Conclusion:
+* Support for DRM-protected content was categorized as a "must" requirement
+* Support for key exchange was categorized as a "must" requirement
+/ Device ability to save key information was marked as "out of scope" for the protocol
+
+Topic: Watermarked content
+* Dominic: Presented support for watermarked content
+* Hadrien: Questioned why watermarking needed to be specifically listed if the protocol is format-agnostic
+* Dominic: Explained it was included to pre-emptively answer questions from readers
+
+Conclusion:
+* Support for watermarked content was categorized as a "must" requirement
+
+Topic: Library-defined interactions
+* Dominic: Presented "end user dynamic menus" as a requirement
+* Hadrien: Noted this was very specific to the DODP protocol
+* Richard: Suggested using more generic terminology
+* Dominic: Emphasized that libraries would expect this functionality
+* Avneesh: Suggested to give example of dynamic menus in DODP so that DODP users can understand.
+* George: Suggested "library-defined menu" as alternative terminology
+* Richard: Proposed "library-defined interactions" to be more inclusive
+
+Conclusion:
+* Renamed to "library-defined interactions" and categorized as a "must" requirement
+* DODP dynamic menus will be referenced as an example
+
+Topic: Search capabilities
+* Dominic: Presented text search and voice search as requirements
+* George: Asked if the protocol or device would handle speech-to-text
+* Dominic: Clarified that voice search would involve sending audio to the server for processing
+* Hadrien: Noted that voice could be handled at the client level and converted to text
+* Richard: Suggested text search should be a "must" and would cover both keyboard input and on-device recognition
+
+Conclusion 
+* Text search was categorized as a "must" requirement
+* Voice search was categorized as a "could" requirement
+
+Topic: Online bookshelf and predefined lists
+* Dominic: Described online bookshelf as allowing users to have titles with the service provider
+* Hadrien: Agreed the concept of a bookshelf is important but questioned the description
+* Dominic: Presented predefined lists like "most popular" and "most recent"
+* Hadrien: Questioned how users would discover these lists and suggested giving catalogues flexibility
+* Dominic: Expressed frustration with services like Netflix where list locations change frequently
+
+Conclusion 
+* Online bookshelf was categorized as a "must" requirement
+* Discussion on predefined lists was not concluded due to time constraints
+
+Action items
+* Dominic: Create a wiki page with anonymized feedback for reference
+* Dominic: Update the requirements wiki as per the discussions
+
 ## Meeting held on December 2, 2025
 
 The [requirements of online delivery protocol](https://github.com/daisy/technical-strategies/wiki/Requirements-of-online-delivery-protocol) were discussed and prioritized.

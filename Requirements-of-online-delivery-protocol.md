@@ -98,23 +98,23 @@ It should be possible for a Reading System to submit a text search query to the 
 It should be possible for a Reading System to submit a voice search query to the Service Provider and receive the results.
 ### Online Bookshelf (Must)
 It should be possible for End Users to have a bookshelf of titles with the Service Provider, to select and read their chosen titles.
-### Predefined lists 
+### Predefined lists (Could)
 It should be possible for the Reading System to obtain from the Service Provider predefined lists such as most popular and most recent.
-### Automatic mode (push model)
+### Automatic mode (push model) (Must)
 It should be possible for the Service Provider to push content to an End User's Reading System.
-### Manual mode (pull model)
+### Manual mode (pull model) (Must)
 It should be possible for an End User's Reading System to request content from their Service Provider.
-#### Storage of reading position, bookmarks and more
+### Storage of reading position, bookmarks and more (Reading position= Must, other (Should)) DL To edit)
 It should be possible for an End Users's reading position, bookmarks, highlights and notes to be stored with the service provider.
-### Teacher assigned readings
-It should be possible for titles to be assigned to an End Users's bookshelf  by a third-party such as a teacher.
-### Contextual browsing
+### Teacher assigned readings (to be reviewed)
+It should be possible for titles to be assigned to an End Users's bookshelf by a third-party such as a teacher.
+### Contextual browsing (Must)
 It should be possible for a End Users to browse the collection based on results from a search.
-### Metadata information
+### Metadata information (Must)
 It should be possible for a Reading System to obtain metadata about a title from the Service Provider before selecting the title or downloading it.
-### Ability control the amount of data 
+### Ability to control the amount of data (No)  
 It should be possible for a Reading System to constrain how much information is returned by queries submitted to the Service Provider.
-### Reading Systems ability to declare its capabilities
+### Reading Systems ability to declare its capabilities (Should)
 It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the End Users.
 ## Remote support
 ### Get assistance

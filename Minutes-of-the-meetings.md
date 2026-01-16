@@ -1,4 +1,103 @@
 
+## Meeting held on January 13, 2026
+
+Topic: Predefined lists in library-defined interaction
+
+Discussion about whether predefined lists like "most popular" and "most recent" should be hardcoded in the protocol or handled dynamically.
+* Dominic: Questioned whether common lists like "most popular" and "most recent" warrant specific protocol elements
+* George: Noted that in educational contexts, these predefined lists might not be relevant and should be optional
+* Hadrien: Suggested distinguishing between protocol requirements and use cases
+
+Conclusion:
+* The group agreed to classify predefined lists as "could" rather than "must" or "should"
+* Libraries should have flexibility to create their own lists based on their specific needs
+
+Topic: Automatic mode and manual mode
+
+Discussion about how content is delivered to users - either automatically or through manual selection.
+* Dominic: Explained that automatic mode is where content is pre-populated for users, while manual mode requires user action
+* Hadrien: Questioned whether this was truly a protocol-level consideration
+* Dominic: Clarified that this relates to how libraries inform reading systems about preferred download behavior
+
+Conclusion 
+* Both modes were classified as "must" features for the protocol
+* The protocol should support both automatic (push) and manual (pull) content delivery models
+* Avneesh suggested using "push model" and "pull model" terminology to reduce confusion
+
+Topic: Storage of reading position, bookmarks and annotations
+
+Discussion about synchronizing reading progress and annotations across devices.
+* Richard: Suggested splitting this into two requirements - reading position (must) and bookmarks/highlights/notes (should)
+* Hadrien: Warned that this is technically challenging, especially with media format agnosticism and synchronized text/audio
+* Hadrien: Noted that W3C is working on representation formats but has excluded protocols
+* Dominic: Suggested the protocol should at least enable sending and retrieving this information
+
+Conclusion 
+* Reading position synchronization was classified as "must"
+* Bookmarks, highlights and notes were classified as "should"
+* The protocol should enable the capability while acknowledging implementation challenges
+
+Topic: Teacher-assigned readings
+
+Discussion about enabling teachers to assign content to students through the protocol.
+* Dominic: Described functionality where teachers can create lists for students
+* George: Explained how Bookshare allows teachers to manage student accounts and assign books
+* Hadrien: Argued this is an application-level feature, not a protocol requirement
+* Hadrien: Suggested what's needed is user authentication and customized presentation
+
+Conclusion 
+* The item was marked for further review
+* The group recognized the need to better distinguish between protocol requirements and application features
+
+Topic: Contextual browsing
+
+Discussion about enabling users to discover related content based on their current context.
+* Hadrien: Explained this as the ability to find related books (same author, genre, series) from current search results
+* George: Noted this would be valuable as many users struggle to find related content
+* Dominic: Questioned whether this requires complex server implementation
+* Hadrien: Clarified this is metadata-driven, not AI-based, and requires protocol support through links
+
+Conclusion 
+* Classified as "must" for the protocol
+* The feature requires protocol-level support through metadata and links
+
+Topic: Metadata information
+
+Brief discussion about the necessity of metadata in the protocol.
+* Dominic: Suggested this should be a "must" as it's essential for content discovery
+
+Conclusion 
+* Classified as "must" for the protocol
+
+Ability to control amount of data
+
+Discussion about whether clients should be able to limit the amount of data returned by queries.
+* Dominic: Suggested this would help clients manage large result sets
+* Hadrien: Strongly objected, noting this would negatively impact caching and performance
+* Hadrien: Argued this is solving an implementation problem at the protocol level
+
+Conclusion 
+* No final decision was made
+
+Topic: Reading system ability to declare capabilities
+
+Discussion about how reading systems can communicate their capabilities to servers.
+* Dominic: Explained how devices could declare support for formats and capabilities (Braille, audio, text)
+* Hadrien: Noted this would be useful but tricky to implement properly
+* Dominic: Provided examples of how this helps filter content for specialized devices
+
+Conclusion 
+* Classified as "should" rather than "must" due to implementation complexity
+* Recognized the value for specialized devices like Braille readers
+
+Action items
+* Dominic: Rephrase the reading position and bookmarks requirements to separate them
+* Dominic: Review and improve language of requirements based on meeting discussions
+* Dominic: Mark teacher-assigned readings for further review
+
+* All participants: Complete the prioritization of remaining requirements in the next meeting
+
+
 ## Meeting held on December 16, 2025
 
 Topic: Email feedback on protocol requirements

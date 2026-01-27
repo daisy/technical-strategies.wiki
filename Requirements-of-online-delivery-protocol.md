@@ -67,19 +67,19 @@ Access to publications should be secured so only registered readers can access t
 ### Libraries want to be able to use schemes that do not require a browser/webview (Should)
 ### Libraries want to be able to use schemes that follow current best practices (Should)
 
-### Libraries want to use their existing authentication mechanisms to authenticate readers 
+### Libraries want to use their existing authentication mechanisms to authenticate readers (DL todo)
 "Mechanisms can include
 * plain username/password
 * username / password with 2FA
 * OAuth/OIDC flows
 * federated authentication
 * ..."
-### The API should use HTTP authentication standards
+### The API should use HTTP authentication standards (DL todo)
 "Use of Authorization header
 * Bearer tokens
 * Basic auth
 * ...
-All trafic should go over HTTPS
+All trafic should go over HTTPS 
 
 ### DRM protected contents possible (Must)
 Content exchanged can be protected by DRM

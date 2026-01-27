@@ -13,8 +13,7 @@ Stakeholders want to ensure that Reading Systems can be developed at affordable 
 ### Investment required to update (Should)
 Stakeholders want to ensure that the selected solution can be afforded by all. Migration costs could hinder the transition / adoption.
 ## Implementation
-### No browser required (TBD)
-DL: To rework to include options including that not having browser should not be disqualifiying
+### The protocol should not require the reading system to have a browser (Must)
 End users want to be able to use a library on multiple types of devices including those without a browser. This might put constraints on certain authorization schemes that require using a browser.
 ### Multi platforms support (Must)
 End users want to be able to use a library on multiple types of devices with various types of operating systems.
@@ -51,7 +50,6 @@ Libraries need a way to communicate important information to End Users—such as
 Some notifications, like overdue reminders, or critical alerts may require the End User to confirm that they have read the message. This feature allows libraries to send messages that End Users must acknowledge before continuing to use the service.
 ### Ability to present Terms of Service and capture the required End User acceptance (Should)
 For accessing a library’s services, End User may need to accept legal or policy agreements. This feature ensures that Reading Systems can display the library’s Terms of Service and record that the End User has agreed to them.
-DL: Add comments that needs ot be there but maybe through the authentification
 ### Support for content expiration, including reminders or automatic removal (Should as reminder, Could as enforcement) 
 In lending models, borrowed books may expire after a set period. The protocol should allow devices to receive information about expiration dates and handle them appropriately—by reminding End Users when a book is about to expire, or automatically removing content when the loan period ends. in some cases to free a digital copy.
 ### Support accessibility metadata for the content/publications (Must)
@@ -67,19 +65,18 @@ Access to publications should be secured so only registered readers can access t
 ### Libraries want to be able to use schemes that do not require a browser/webview (Should)
 ### Libraries want to be able to use schemes that follow current best practices (Should)
 
-### Libraries want to use their existing authentication mechanisms to authenticate readers (DL todo)
+### Libraries want to use their existing authentication mechanisms to authenticate readers (Must, but possibly a finite list of option to be supported)
 "Mechanisms can include
 * plain username/password
 * username / password with 2FA
 * OAuth/OIDC flows
 * federated authentication
 * ..."
-### The API should use HTTP authentication standards (DL todo)
-"Use of Authorization header
+### The API shoud use secured authentication standards (Must)
+* Use of Authorization header
 * Bearer tokens
 * Basic auth
-* ...
-All trafic should go over HTTPS 
+* The protocol must use a secure transport protocol (such as HTTPS)
 
 ### DRM protected contents possible (Must)
 Content exchanged can be protected by DRM
@@ -117,7 +114,7 @@ It should be possible for a Reading System to constrain how much information is 
 ### Reading Systems ability to declare its capabilities (Should)
 It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the End Users.
 ## Remote support
-### Get assistance
+### Get assistance 
 End Users must be able to access assistance through multiple accessible modes, including text messaging, live chat, email, and telephone support, to ensure inclusive and flexible communication. 
 ### Push configuration
 A library can push or update a configuration on a device by sending a structured payload through a secure communication channel, allowing the device to automatically apply new settings without manual intervention. This ensures consistent, centralized management and seamless updates across multiple devices.

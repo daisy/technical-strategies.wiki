@@ -44,7 +44,7 @@ Discussion about the process moving forward after completing the requirements do
 * Avneesh: Noted a critical decision would be whether to use DAISY Online as a base and merge features from OPDS, or vice versa
 * Richard: Mentioned upcoming DAISY technical meeting in June and another in Tokyo in November as potential milestones
 * Hadrien: Asked for clarification about the intended audience for June and November meetings
-* Avneesh: Explained that technical details go to members while high-level details go to board members/technical managers
+* Avneesh: Explained that technical details go to the technical staff of the members while high-level details go to board members. In a month time we would come to know how Oslo meeting is shaping up, towards technical managers side or towards technical staff side. We should prepare accordingly.
 
 Conclusion:
 * Complete the requirements document in the next meeting

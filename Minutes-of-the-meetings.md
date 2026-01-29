@@ -1,4 +1,68 @@
 
+## Meeting held on January 27, 2026
+
+Since number of participants were traveling or were able to joined late, the group decided to focus on improving the language of existing requirements, while the discussions on the priority of remaining requirements has been moved to the next meting.
+
+Topic: Protocol requirements refinement
+
+The group worked on rephrasing several requirements to make them clearer and more precise.
+* Dominic: Presented the first item about "no browser required" and asked how to rephrase it
+* Avneesh: Suggested rephrasing from a protocol perspective: "the protocol must support devices with no browser support"
+* Richard: Proposed alternative wording: "the protocol should not require the reading system to have or make use of a browser"
+* Dominic: Discussed the requirement about terms of service acceptance, explaining the need for libraries to capture user agreement
+* Dominic: Discussed the requirement of supporting different authentication methods.
+* Avneesh: Suggested leaving technical authentication details for later technical working group discussions and focus at principle level for the requirements
+* Richard: Emphasized the principle that libraries should be able to use their existing authentication mechanisms
+*Michi: Pointed out that basic authentication is an HTTP-specific feature
+* Richard: Suggested wording: "the protocol must use a secure transport protocol, such as HTTPS"
+
+Topic: Reading position and bookmarks
+
+Brief discussion about splitting requirements for reading position tracking from other features.
+
+* Dominic: Mentioned previous agreement to split reading position (must have) from bookmarks and highlights (should have)
+* Dominic: Committed to updating the document offline to reflect this split
+
+Topic: Protocol adoption concerns:
+
+Discussion about ensuring adoption of any new protocol that might be developed.
+* Avneesh: Expressed concern that the work on requirements clearly show the gaps that we need to address but before we commit to a working group for driving next generation protocol, we need to ensure that organizations are willing to adopt a new protocol
+* Dominic: Shared concerns about libraries creating their own protocols and the burden on reading system developers
+* Hadrien: Noted that many libraries are unhappy with DODP but lack the means to implement something new
+* Dominic: Mentioned hardware limitations as a barrier to adoption for some libraries
+* Basile: Suggested that at some point a decision needs to be made to move forward even if older devices can't be updated
+* Richard: Emphasized the need to get the DAISY library community behind any new protocol and suggested to utilize face to face meeting possibilities in Oslo in June to make this assessment.
+
+Conclusion 
+* Need to ensure a critical mass of libraries commit to implementing any new protocol
+* Important to create both technical details and high-level executive summary to help with adoption
+
+Topic: Next steps
+
+Discussion about the process moving forward after completing the requirements document.
+* Avneesh: Suggested next steps would be to list candidate protocols (DAISY, OPDS) and compare features
+* Avneesh: Noted a critical decision would be whether to use DAISY Online as a base and merge features from OPDS, or vice versa
+* Richard: Mentioned upcoming DAISY technical meeting in June and another in Tokyo in November as potential milestones
+* Hadrien: Asked for clarification about the intended audience for June and November meetings
+* Avneesh: Explained that technical details go to members while high-level details go to board members/technical managers
+
+Conclusion:
+* Complete the requirements document in the next meeting
+* Develop arguments for convincing libraries to adopt a new protocol
+* Identify and review candidate protocols
+* Present work at the DAISY technical meeting in June
+
+Action items:
+
+Dominic:
+* Update the document to split reading position (must) from bookmarks/highlights (should)
+* Add comments received via email to GitHub
+* Update the requirement about secure authentication based on Richard's suggestion
+
+All participants:
+* Come prepared for the next meeting in two weeks to review the remaining 5 items
+* Consider providing feedback through GitHub issues
+
 ## Meeting held on January 13, 2026
 
 Topic: Predefined lists in library-defined interaction

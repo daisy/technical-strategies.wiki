@@ -116,13 +116,13 @@ It should be possible for a Reading System to constrain how much information is 
 ### Reading Systems ability to declare its capabilities (Should)
 It should be possible for a Reading System to inform the Service Provider about its capabilities to offer the possibility to customise the titles and features offered to the End Users.
 ## Remote support
-### Get assistance 
+### Get assistance (Not)
 End Users must be able to access assistance through multiple accessible modes, including text messaging, live chat, email, and telephone support, to ensure inclusive and flexible communication. 
-### Push configuration
+### Push configuration (Not)
 A library can push or update a configuration on a device by sending a structured payload through a secure communication channel, allowing the device to automatically apply new settings without manual intervention. This ensures consistent, centralized management and seamless updates across multiple devices.
-### Technical support information
-The device includes built‑in guidance on how to access technical support, ensuring help is always at hand. This same information is also provided in accessible documentation, making it easy for all End Users to find and use support resources independently.
-### End Users able to report error to the library
+### Technical support information (Must)
+The protocal support discoverability of technical support through links.
+### End Users able to report error to the library (to be reviewed)
 End Users can report issues directly through the system’s reporting tool, which prompts them to enter the content ID along with details of the exact location where the error occurs. They should also provide a clear description of the nature of the issue, such as incorrect metadata, missing catalog entries, or bookshelf access errors. This ensures that the support team can quickly identify, track, and resolve the problem with precision.
-### Library error reporting to the End Users
+### Library error reporting to the End Users (Must, must be rephrased)
 Libraries have a responsibility to keep End Users informed about issues that affect access to services, such as planned outages, system maintenance, or unexpected disruptions. Clear communication also extends to account-related information, including due dates, fines, or policy updates. To ensure reliability, the End User's device must directly support these communications so that important notices are delivered promptly and without interruption.

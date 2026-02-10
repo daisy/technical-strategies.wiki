@@ -101,8 +101,10 @@ It should be possible for the Reading System to obtain from the Service Provider
 It should be possible for the Service Provider to push content to an End User's Reading System.
 ### Manual mode (pull model) (Must)
 It should be possible for an End User's Reading System to request content from their Service Provider.
-### Storage of reading position, bookmarks and more (Reading position= Must, other (Should)) DL To edit)
-It should be possible for an End Users's reading position, bookmarks, highlights and notes to be stored with the service provider.
+### Storage of reading position( Must)
+It should be possible for an End Users's reading position to be stored with the service provider.
+### Storage of bookmarks of all types (Should)
+It should be possible for an End Users' bookmarks, highlights and notes to be stored with the service provider.
 ### Teacher assigned readings (to be reviewed)
 It should be possible for titles to be assigned to an End Users's bookshelf by a third-party such as a teacher.
 ### Contextual browsing (Must)

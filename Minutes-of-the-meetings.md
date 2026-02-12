@@ -55,14 +55,14 @@ Conclusion
 Topic: Library error reporting to users
 
 Discussion about libraries communicating service issues to users
-Dominic: Presented the requirement for libraries to inform users about service issues like outages or account problems
-Hadrien: Distinguished between transaction-related errors (handled by HTTP status codes) and asynchronous notifications
-Michi: Shared their implementation where the client checks for system messages when opening
-Dominic: Emphasized the importance of proactive communication about service issues
-Hadrien: Noted the technical differences between pushing and polling for information
+* Dominic: Presented the requirement for libraries to inform users about service issues like outages or account problems
+* Hadrien: Distinguished between transaction-related errors (handled by HTTP status codes) and asynchronous notifications
+* Michi: Shared their implementation where the client checks for system messages when opening
+* Dominic: Emphasized the importance of proactive communication about service issues
+* Hadrien: Noted the technical differences between pushing and polling for information
 
 Conclusion 
-*The group agreed this is an important requirement that must be included
+* The group agreed this is an important requirement that must be included
 * The requirement needs rephrasing to clarify it
 
 Topic: Next steps for requirements document

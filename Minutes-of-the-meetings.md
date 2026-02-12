@@ -1,4 +1,90 @@
 
+## Meeting held on February 10, 2026
+
+The group continued to discuss the priority of the remaining requirements.
+
+Topic 1: Remote support requirements - Get assistance
+
+Discussion on whether user assistance options should be part of the protocol
+* Dominic: Presented the requirement about users accessing assistance through multiple modes (text messages, live chat, email, telephone)
+* Hadrien: Questioned whether these communication methods should be part of the protocol itself or just discoverable through the protocol
+* George: Suggested that help information already available would include how to get external support
+* Hadrien: Proposed that discoverability through links would be sufficient rather than implementing the communication channels in the protocol
+
+Conclusion 
+* The group agreed this should not be a core protocol requirement
+* Information about assistance options should be discoverable through the protocol but implemented outside the protocol
+
+Topic: Push configuration requirement
+
+Discussion about whether libraries should be able to push configuration updates to devices
+* Dominic: Presented the requirement for libraries to push configuration updates to devices
+* Hadrien: Argued this is out of scope as each device and reading application has its own approach to configuration
+* Avneesh: Asked if this relates to hardware players specifically
+* Dominic: Acknowledged it might be more relevant for simple physical devices used by people who need assistance
+* George: Questioned how libraries would handle this if it's outside the protocol
+* Hadrien: Suggested that good link models could handle this through discoverability without specific protocol implementation
+
+Conclusion:
+* The group determined this should be outside the core protocol
+* Such functionality could be implemented through proprietary solutions between libraries and device manufacturers
+
+Topic: Technical support information
+
+Discussion about providing technical support information to users
+* Dominic: Presented the requirement for devices to include built-in guidance on accessing technical support
+* Hadrien: Suggested this is similar to previous items and is about discoverability through links
+* Dominic: Emphasized the importance of users being able to find support information within the protocol
+* Avneesh: Proposed rephrasing to focus on discoverability of support information
+
+Conclusion 
+* The group agreed this should be a requirement but rephrased to focus on protocol supporting discoverability of the ways to get technical support
+
+Topic: End user reporting errors to library
+
+Discussion about enabling users to report content errors
+* Dominic: Presented the requirement for users to report issues directly through a reporting tool
+* Hadrien: Argued this is another case of link discoverability rather than core protocol functionality
+* George: Emphasized the importance of identifying the specific content when reporting issues
+* Hadrien: Explained that the link could contain the content identifier, making it easy to report specific issues
+* Dominic: Noted the importance of avoiding debugging the wrong content due to ambiguous reports
+
+Conclusion 
+* The importance of including content identifiers in error reporting was acknowledged, and we will revisit this requirement.
+
+Topic: Library error reporting to users
+
+Discussion about libraries communicating service issues to users
+Dominic: Presented the requirement for libraries to inform users about service issues like outages or account problems
+Hadrien: Distinguished between transaction-related errors (handled by HTTP status codes) and asynchronous notifications
+Michi: Shared their implementation where the client checks for system messages when opening
+Dominic: Emphasized the importance of proactive communication about service issues
+Hadrien: Noted the technical differences between pushing and polling for information
+
+Conclusion 
+*The group agreed this is an important requirement that must be included
+* The requirement needs rephrasing to clarify it
+
+Topic: Next steps for requirements document
+
+Discussion about finalizing and distributing the requirements document
+* Avneesh: Suggested parallel work on communicating with the broader DAISY community and creating a comparison table for existing technologies
+* Dominic: Proposed circulating the document for a two-week comment period before transforming it into a comparison table
+* Hadrien: Requested time to review the entire document before broader circulation
+* Avneesh: Asked about the timeline for reviewing and rephrasing marked items
+
+Conclusion 
+* Two-week review period established until February 24th
+* The issue tracker should be used for comments and suggestions
+* The document will be updated with additional requirements that Dominic received from libraries
+
+Action items:
+* Dominic: Merge additional requirements received from libraries (within one week)
+* Dominic: Update the document based on today's discussion
+* All participants: Review the complete requirements document by February 24th
+* All participants: Submit comments and suggestions using the issue tracker
+
+
 ## Meeting held on January 27, 2026
 
 Since number of participants were traveling or were able to joined late, the group decided to focus on improving the language of existing requirements, while the discussions on the priority of remaining requirements has been moved to the next meting.

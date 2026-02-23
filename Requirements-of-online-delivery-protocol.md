@@ -4,6 +4,7 @@ The DAISY Technical Strategies Forum has prepared the first draft of the require
 
 To provide feedback, please open an [issue](https://github.com/daisy/technical-strategies/issues) in the project’s GitHub repository or email us at (Dominic.labbe@humanware.com).
 
+Comments provided by email can be found at [comments page](https://github.com/daisy/technical-strategies/wiki/Comments-received)
 
 ## General
 ### Based on open source technology (Must)

@@ -1,13 +1,15 @@
 # Library with no DOD server
 ## Server performance (Should)
 Libraries want to operate the service at a reasonable cost. For example, reducing number of calls to server and increasing payload in each call improves efficiency and reduces the cost.
+
 **Comment: I hope that multiple reasonable cost options are available and that they are presented clearly, without focusing on specific examples such as performance concerns.**
 ## Include meta data with results (Must)
 End Users and libraries want to get information regarding the results of search or browse to allow them to make a decision about this content. Title, author, description are some examples of such information.
+
 **Comment: It would be helpful if the publication year were added to the examples**
 Support downl## oad
 Libraries want to allow their End Users to be able to download content to allow reading when not connected to the internet
-**Comment: It is necessary to consider DRM-related issues and to determine whether offline download functionality should be supported as part of online delivery
+**Comment: It is necessary to consider DRM-related issues and to determine whether offline download functionality should be supported as part of online delivery**
 
 # Library with a DODP V1 and V2 server
 The following suggestions of the library are in addition to those in the draft requirements:

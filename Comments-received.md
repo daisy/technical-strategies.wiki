@@ -8,7 +8,7 @@ End Users and libraries want to get information regarding the results of search 
 
 **Comment: It would be helpful if the publication year were added to the examples**
 Support downl## oad
-Libraries want to allow their End Users to be able to download content to allow reading when not connected to the internet
+## Libraries want to allow their End Users to be able to download content to allow reading when not connected to the internet
 **Comment: It is necessary to consider DRM-related issues and to determine whether offline download functionality should be supported as part of online delivery**
 
 # Library with a DODP V1 and V2 server

@@ -22,11 +22,11 @@ The following suggestions of the library are in addition to those in the draft r
 * Storage of Bookmarks/last reading position on server side to allow reading across platforms/devices.
 * Able to receive library Messages/Notifications with priority (High/Normal) so players can present it to user appropriately.
 * Allow for (or be expandable) voice control attributes to accommodate platforms such as Voice Assistants, and voice control of devices.
-* Allow User input:
-> For user to ‘accept’ conditions of membership by answering questions
-> For user to provide feedback such as ‘like/dislike’ for a title
-> For a survey such as “please select one of the following answers A, B or C
-> For user to send a short text or audio message to the service such as “I would like to request XYZ…”
+* **Allow User input:**
+* For user to ‘accept’ conditions of membership by answering questions
+* For user to provide feedback such as ‘like/dislike’ for a title
+* For a survey such as “please select one of the following answers A, B or C
+* For user to send a short text or audio message to the service such as “I would like to request XYZ…”
 * Allow for inclusion of ‘other’ formats/information such as web-radio URL/PLS so that a player can stream webradio, podcasts, etc.
 * ‘Guest mode’ to allow a user to access minimum features/embedded content prior to logging in/joining a service (‘try before buy’).
 * Allow for provision of statistics/data provided by the reading device (e.g. hours/frequency of use, device/content crashes, error types).
@@ -42,19 +42,32 @@ The following suggestions of the library are in addition to those in the draft r
 * Of the specific requirements listed, we have the following comments regarding their importance.
 
 * “The system should allow End Users to discover multiple libraries through a single aggregated access service”
-**This sounds like something that would need to be set up and maintained by some organization. If this is not possible then at a minimum, users should be able to access multiple services using the protocol from a single device. Canadian users could have 3-4 service providers that they have access to.
-*No browser required
-**This one is critical for us.
-*Content type independence
-**This is critical, particularly as we look to better support digital delivery of braille, epub and as formats evolve. 
-* Library content access should be secured
-**This is a must from our perspective. We’re interested in greater clarity about authentication mechanism and standards as the protocol is developed.
-* Online Bookshelf
-**The support for the concept of an online bookshelf specific to the user is critical. 
-* Support accessibility metadata for the content/publications and a few other requirements about metadata
-**What metadata scheme overall and for accessibility metadata specifically is envisaged? It needs to be clear what fields are required and which are optional, and the scheme needs to accommodate a variety of current and future formats. Libraries use widely varying metadata schemes and practices.**
-*Contextual browsing
-**I’m not sure how this requirement would differ from viewing search results. **
+
+**Comment: This sounds like something that would need to be set up and maintained by some organization. If this is not possible then at a minimum, users should be able to access multiple services using the protocol from a single device. Canadian users could have 3-4 service providers that they have access to.**
+
+## No browser required
+
+**Comment: This one is critical for us.**
+
+## Content type independence
+
+**Comment: This is critical, particularly as we look to better support digital delivery of braille, epub and as formats evolve.**
+
+## Library content access should be secured
+
+**Comment: This is a must from our perspective. We’re interested in greater clarity about authentication mechanism and standards as the protocol is developed.**
+
+## Online Bookshelf
+
+**Comment: The support for the concept of an online bookshelf specific to the user is critical.**
+
+## Support accessibility metadata for the content/publications and a few other requirements about metadata
+
+**Comment: What metadata scheme overall and for accessibility metadata specifically is envisaged? It needs to be clear what fields are required and which are optional, and the scheme needs to accommodate a variety of current and future formats. Libraries use widely varying metadata schemes and practices.**
+
+## Contextual browsing
+
+**Comment: I’m not sure how this requirement would differ from viewing search results.**
 
 
 

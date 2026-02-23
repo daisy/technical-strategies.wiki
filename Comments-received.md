@@ -23,10 +23,10 @@ The following suggestions of the library are in addition to those in the draft r
 * Able to receive library Messages/Notifications with priority (High/Normal) so players can present it to user appropriately.
 * Allow for (or be expandable) voice control attributes to accommodate platforms such as Voice Assistants, and voice control of devices.
 * Allow User input:
-**For user to ‘accept’ conditions of membership by answering questions**
-**For user to provide feedback such as ‘like/dislike’ for a title**
-** For a survey such as “please select one of the following answers A, B or C**
-**For user to send a short text or audio message to the service such as “I would like to request XYZ…”**
+> For user to ‘accept’ conditions of membership by answering questions
+> For user to provide feedback such as ‘like/dislike’ for a title
+> For a survey such as “please select one of the following answers A, B or C
+> For user to send a short text or audio message to the service such as “I would like to request XYZ…”
 * Allow for inclusion of ‘other’ formats/information such as web-radio URL/PLS so that a player can stream webradio, podcasts, etc.
 * ‘Guest mode’ to allow a user to access minimum features/embedded content prior to logging in/joining a service (‘try before buy’).
 * Allow for provision of statistics/data provided by the reading device (e.g. hours/frequency of use, device/content crashes, error types).

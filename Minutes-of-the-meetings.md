@@ -1,4 +1,111 @@
 
+## Meeting held on February 24, 2026
+
+Topic: Comments from libraries for the requirements
+
+The team reviewed feedback received from three libraries that have experience with DODP to ensure their needs are addressed in the new protocol.
+* Dominic: Shared a wiki page with comments from three libraries
+* Hadrien: Provided technical insights on protocol-level requirements versus implementation details
+* Avneesh: Noted that some requirements had already been addressed in previous discussions, and some of these libraries have extensive experience of implementing DODP.
+* Richard: Emphasized the importance of not neglecting feedback from libraries with extensive DAISY Online experience
+* Avneesh: We should park the important requirements, may be below the existing list of requirements, and then figure out how to incorporate them.
+
+Conclusion 
+* Comments will be parked and reviewed and incorporated where appropriate before broader membership review
+
+
+Topic: Guest mode/anonymous access requirement
+
+Discussion about allowing users to access limited content without logging in.
+* Dominic: Explained Vision Australia's request for a "guest mode" to allow users to access minimum features before logging in
+* Hadrien: Distinguished between browsing a catalogue anonymously and accessing content without authentication
+* George: Clarified the use case as allowing potential users to explore if a service meets their needs before going through registration
+* Richard: Emphasized the importance of allowing users to experience services without logging on
+
+Conclusion:
+* This requirement needs further consideration in the protocol design
+* The protocol should support different levels of access, including anonymous browsing
+
+Topic: Pagination and filtering
+
+Discussion about the need for server-side pagination and filtering capabilities.
+* Dominic: Shared CILA's comment about pagination of list results and filtering search results
+* Hadrien: Emphasized these are important protocol-level requirements, not just implementation details
+* Hadrien: Explained that faceted search is a common pattern on the web that should be supported
+* Dominic: We already have something in searching requirement, I will review and edit it.
+
+Conclusion:
+* Pagination and filtering capabilities should be explicitly included in the protocol requirements
+* These features are essential for efficient catalogue browsing and search
+
+Topic: Metadata extensibility
+
+Discussion about metadata schemes and extensibility in the protocol.
+* Dominic: Shared CILA's concerns about metadata schemes and extensibility
+* Hadrien: Explained the need for a core metadata vocabulary with extensibility mechanisms
+* Avneesh: Mentioned various metadata standards (Mark 21, schema.org, Onyx, Dublin Core)
+* Hadrien: Noted the importance of supporting accessibility metadata in the protocol
+* Avneesh: We already have the requirement of supporting metadata, including accessibility metadata. The decision for which metadata standard to use will happen in the working group when the specifications work starts.
+
+Conclusion:
+* The protocol needs to define a core metadata scheme
+* Extensibility mechanisms are required to support various metadata needs
+* Accessibility metadata support is particularly important
+
+Topic: Discoverability and multiple library access
+
+Discussion about how users can discover and access multiple libraries.
+* Dominic: Shared CILA's comment about allowing users to discover multiple libraries through a single aggregated service
+* Hadrien: Distinguished between aggregating a list of libraries versus aggregating data across libraries
+* Dominic: Mentioned maintaining a list of known DODP servers in his implementation
+* Hadrien: Emphasized the importance of allowing users to add libraries not in predefined lists
+
+Conclusion:
+* While a central registry would be ideal, it's not strictly part of the protocol
+* The protocol should facilitate discovery and support accessing multiple libraries from a single device/reading app
+
+Topic: Online bookshelf functionality
+
+Brief discussion about the importance of online bookshelf functionality.
+* Dominic: Noted CILA's comment about the critical importance of an online bookshelf specific to the user
+* Dominic: Explained how this functions like a book club for older users, with suggestions in their online bookshelf
+
+Conclusion:
+* This requirement needs to be reviewed to ensure it's properly addressed in the protocol
+
+
+Topic: DRM and offline reading
+
+Discussion about handling DRM and offline reading capabilities.
+* Dominic: Shared a comment about allowing end users to download content for offline reading
+* Hadrien: Explained that DRM identification and discovery are important protocol considerations
+* Dominic: Noted that DRM requirements vary by country and legal context
+
+Conclusion:
+* The protocol should support identification of DRM but not go in further details of DRM specifications
+* Offline reading capabilities should be supported
+
+Topic: Next meeting
+* Avneesh: Two weeks from now some of us would beIN CSUN, some in London book fare and other parallel events. When should we have next meeting.
+* Dominic: on March 17.
+* Avneesh: North America will change clocks on March 8, so our meeting will be at 14 UTC.
+
+Conclusion:
+* Next meeting is on March 17, 2026, at 14 UTC
+
+Action items:
+
+Dominic 
+* Make suggestions for addressing library comments by tomorrow night
+* Review and clarify the "contextual browsing" requirement
+* Implement approved changes to the wiki by Thursday
+
+Avneesh 
+* Announce the document for broader membership review by Monday/Tuesday next week
+
+All 
+* Review Dominic's suggestions for addressing library comments
+
 ## Meeting held on February 10, 2026
 
 The group continued to discuss the priority of the remaining requirements.

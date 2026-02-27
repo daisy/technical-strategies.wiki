@@ -59,6 +59,14 @@ Accessible books may provide different ways of reading like text-only, audio boo
 Instead of manually configuring each library one by one, End Users could access a central service that lists all participating libraries, where each participating library has provided the End User its own credentials.
 ### The protocol should allow End Users to submit credentials provided by different libraries to a aggregated access service (Out of scope, part of service maybe not the protocol)
 This feature would allow a End Users’ authentication information to be securely shared by an aggregated access service, so the End Users does not need to enter their username and password repeatedly for each library. We need to evaluate security concerns with this feature.
+### Guess mode (could)
+The protocol should allow the implementation of an anonymous usage of the library with in a limited scope as defined by the library
+### Search and Browse (Should)
+The protocol should allow to request a certain number of results. The protocol should also allow to apply filter to some search
+### Online bookshelf (Must)
+The protocol should the library to maintain an online bookshelf of content selected by or for the user. This requirement could be addressed through the used of library defined lists.
+### Discoverabilty (Should)
+Users should be able to discover libraries and add access to libraries in their reading systems. This may be implemented at protocol level or at reading system level.
 ## Security
 ### Library content access could be secured (Must) 
 Access to publications should be secured so only registered readers can access them
@@ -111,7 +119,7 @@ It should be possible for titles to be assigned to an End Users's bookshelf by a
 ### Contextual browsing (Must)
 It should be possible for a End Users to browse the collection based on results from a search.
 ### Metadata information (Must)
-It should be possible for a Reading System to obtain metadata about a title from the Service Provider before selecting the title or downloading it.
+It should be possible for a Reading System to obtain metadata about a title from the Service Provider before selecting the title or downloading it. Meta data should be extensive to cover future needs but also library specific information.
 ### Ability to control the amount of data (No)  
 It should be possible for a Reading System to constrain how much information is returned by queries submitted to the Service Provider.
 ### Reading Systems ability to declare its capabilities (Should)

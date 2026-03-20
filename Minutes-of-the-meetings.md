@@ -22,10 +22,11 @@ Topic: Discussion for significance of online delivery protocols
 * Richard mentioned a smooth demonstration of the National Library Service's Alexa skill at CSUN, suggesting potential comparisons or collaborations for future protocols. 
 * The discussion explored the potential benefits of standardized protocols for different devices and platforms, though no final decisions were made.
 * The group discussed developing a standard protocol for managing digital devices used by visually impaired users, with Basile explaining the need to support both new and old devices while maintaining consistency in user experience. 
-* Avneesh asked if the requirements were understood and appropriate from Basile's perspective.
+* Avneesh asked if the requirements were understandable and are appropriate from Basile's perspective.
 * Basile confirmed that these are appropriate.
 * Dominic noted the limited representation of organizations serving older age users.
-* The team agreed to reach out to additional countries including Japan and Brazil for input, and to prepare for the upcoming technical meeting in Oslo. * * They also discussed the importance of achieving critical mass before proceeding with any new protocol development to avoid creating another isolated format.
+* The team agreed to reach out to additional countries including Japan and Brazil for input, and to prepare for the upcoming technical meeting in Oslo.
+* They also discussed the importance of achieving critical mass before proceeding with any new protocol development to avoid creating another isolated format.
 
 ## Meeting held on February 24, 2026
 

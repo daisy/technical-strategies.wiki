@@ -1,4 +1,32 @@
 
+## Meeting held on March 17, 2026
+
+Topic: Project Status and Next Steps
+* The team discussed the current status of a project, with Richard suggesting they need to test appetite for the initiative before moving forward to a working group. 
+* Avneesh mentioned receiving regrets from several team members including Arne and Michi for today, and noted a deadline of the 20th for receiving the feedback for the requirements. 
+* Dominic joined late due to internet issues and confirmed he had incorporated feedback from Vision Australia and Canadians into the requirements list, with the next step being to create a comparison table between DAISY Online Protocol and OPDS.
+
+Topic: Oslo Meeting Preparation:
+* The team discussed preparing for an upcoming Oslo meeting where they will test investor interest in upgrading to a new protocol. 
+* Dominic agreed to create a table in the wiki using proper markup for accessibility, with the option to share it with the team for review before completion. 
+* The group decided to maintain their regular meeting schedule.
+
+Topic: Meeting Scheduling and Requirements Planning:
+* Avneesh and Dominic agreed to schedule a meeting for the 31st, with Avneesh committing to send a calendar invite. 
+* Dominic planned to create a table of requirements and preparation by Thursday to compare different solutions, including DODP and ODPS. 
+* Dominic also discussed potential travel to Oslo for a meeting, noting challenges due to the company's larger size and complex travel approval process.
+
+Topic: Discussion for significance of online delivery protocols 
+* The team discussed the importance and future of online delivery protocols, particularly for digital content access. 
+* Basile shared that AVH, a French organization, has not traditionally used DODP or similar protocols, focusing instead on APIs and apps, especially for smart speakers and mobile devices. He emphasized the need for a robust search engine to help users navigate their extensive collection of over 80,000 books, highlighting challenges with vocal navigation on smart speakers. 
+* Richard mentioned a smooth demonstration of the National Library Service's Alexa skill at CSUN, suggesting potential comparisons or collaborations for future protocols. 
+* The discussion explored the potential benefits of standardized protocols for different devices and platforms, though no final decisions were made.
+* The group discussed developing a standard protocol for managing digital devices used by visually impaired users, with Basile explaining the need to support both new and old devices while maintaining consistency in user experience. 
+* Avneesh asked if the requirements were understood and appropriate from Basile's perspective.
+* Basile confirmed that these are appropriate.
+* Dominic noted the limited representation of organizations serving older age users.
+* The team agreed to reach out to additional countries including Japan and Brazil for input, and to prepare for the upcoming technical meeting in Oslo. * * They also discussed the importance of achieving critical mass before proceeding with any new protocol development to avoid creating another isolated format.
+
 ## Meeting held on February 24, 2026
 
 Topic: Comments from libraries for the requirements

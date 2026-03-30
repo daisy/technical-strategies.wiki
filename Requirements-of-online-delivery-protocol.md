@@ -6,7 +6,7 @@ To provide feedback, please open an [issue](https://github.com/daisy/technical-s
 
 Comments provided by email can be found at [comments page](https://github.com/daisy/technical-strategies/wiki/Comments-received)
 
-[Potential solution comparison table](https://github.com/daisy/technical-strategies/wiki/Solutions-evaluation-table)
+[Potential solutions comparison table](https://github.com/daisy/technical-strategies/wiki/Solutions-evaluation-table)
 
 ## General
 ### Based on open source technology (Must)

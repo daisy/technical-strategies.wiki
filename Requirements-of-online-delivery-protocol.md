@@ -6,6 +6,8 @@ To provide feedback, please open an [issue](https://github.com/daisy/technical-s
 
 Comments provided by email can be found at [comments page](https://github.com/daisy/technical-strategies/wiki/Comments-received)
 
+[Potential solution comparison table](https://github.com/daisy/technical-strategies/wiki/Solutions-evaluation-table)
+
 ## General
 ### Based on open source technology (Must)
 Stakeholders want to ensure that the required technology would not be based on proprietary components that might limit the development of multiple solutions.

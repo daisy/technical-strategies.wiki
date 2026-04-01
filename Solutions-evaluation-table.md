@@ -1,4 +1,4 @@
-|Requirements | candidate 1 | candidate 2 | candidate 3 |
+|Requirements | DODP v1 | DODP v2 | OPDS |
 | --- | --- | --- | --- |
 |Based on open source technology (Must)|
 | No technologies requiring royalties (Must)

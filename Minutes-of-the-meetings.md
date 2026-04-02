@@ -1,4 +1,37 @@
 
+## Meeting held on March 31, 2026
+
+Topic: Candidate Ranking for existing protocols:
+
+The team discussed ranking candidates for the identified requirements, focusing on DODP, OPDS and potentially private APIs like Bookshare. 
+
+Hadrien raised concerns about comparing private APIs to public ones, as they serve different purposes and have different architectures. 
+
+Dominic clarified that existing APIs like Bookshare would not be candidates but could be used to highlight potential improvements in a future phase. 
+
+The group agreed to focus on DODP V1, DODP V2, and OPDS for now, leaving the inclusion of other potential solutions for later consideration.
+
+Topic: Online Delivery Solutions Comparison 
+
+Hadrien and Dominic discussed comparing different solutions, including DODP V1, V2, and OPDS. They agreed to create a three-column comparison table to rank these solutions based on their current state and support for various features. The discussion touched on the importance of interoperability and the different reasons libraries might want to update from their current solutions. They also considered how to assess support for specific features, distinguishing between protocols that are missing building blocks and those that need combinations of existing elements. 
+Dominic proposed starting with a factual assessment of current support and potentially adding a second round to evaluate the ease of improving any solution to address gaps.
+
+Topic: Missing Functionality Review Planning:
+
+The team agreed on a plan for reviewing missing functionality, with Dominic taking responsibility for DODP and Hadrien for OPDS. They decided to work offline initially, using Google Docs for collaboration before transferring results to GitHub. The team scheduled a review meeting for April 14th to discuss preliminary findings, with an emphasis on maintaining a factual approach throughout the assessment process.
+
+Topic: Bookshare API and Accessibility Planning
+
+The team discussed engagement with Bookshare after the 14th to explore their API capabilities, with Dominic noting that while Bookshare isn't a primary solution, they could be interested in the technology. 
+
+Action items:
+* Dominic: Re-sort the requirements table by priority (Must, Should, etc.) and update columns to DODP V1, DODP V2, and OPDS.
+* Dominic: Work offline on filling the DODP V1 and V2 columns in the requirements table, then share results with Hadrien.
+* Hadrien: Fillup OPDS column
+* Dominic and Hadrien: Coordinate to avoid overwriting each other's edits (e.g., via Google Doc or offline copies), then combine results for group review.
+* All: Regroup on 14th April to review the preliminary results of the requirements table.
+
+
 ## Meeting held on March 17, 2026
 
 Topic: Project Status and Next Steps

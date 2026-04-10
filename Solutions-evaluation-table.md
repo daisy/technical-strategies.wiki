@@ -30,7 +30,7 @@
 | Metadata information (Must)| Yes | Yes | Yes
 | Technical support information (Must)| **No** | **No** | Yes
 | Library error reporting to the End Users (Must)| Yes | Yes | **No**
-| Investment required to update (Should)| Yes | Yes | Yes
+| Investment required to update (Should)| TDB | TBD | TBD
 | Performance concerns (Should)| Yes | Yes | Yes
 | Server performance (Should)| Yes | Yes | Yes
 | Support for optional or mandatory End Users acknowledgment of notifications (Should)| **No**| **No**| **No**
@@ -46,6 +46,6 @@
 | Allow libraries to indicate the type of user names and passwords (Could)| **No** | **No** | Yes
 | Allow libraries to control the amount of content to be kept locally (Could)| **No**| **No** | **No**
 | The system should allow End Users to discover multiple libraries through a single aggregated access service (Could) | **No**| **No**| Yes
-| Guess mode (could)| Yes | Yes | Yes
+| Guess mode (could)| **No** | Yes | Yes
 | Predefined lists (Could)| Yes | Yes | Yes
 | Voice search (Could)| Yes | Yes | **No**

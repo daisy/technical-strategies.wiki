@@ -1,4 +1,18 @@
 
+## Meeting held on April 14, 2026
+
+
+The meeting focused on comparing the DAISY Online Delivery Protocol (DODP both V1 and V2) and OPDS (Open Packaging Format for Digital Libraries) protocols, with Dominic presenting a detailed analysis of their differences and capabilities. The discussion covered various technical features including notification systems, accessibility metadata, multiple authorization schemes, and support for different technologies like SOAP vs REST. Participants reviewed both protocols' strengths and limitations. The group concluded that neither protocol has significant blockers preventing upgradation, though both would require investment from libraries, particularly for older hardware devices that might need upgrades. The conversation highlighted the need to gather feedback from libraries about the practical implications and costs of migrating to either protocol, while noting that people who are on old devices and cannot come along  is a vulnerable population to consider.
+
+The comparison table is at: https://github.com/daisy/technical-strategies/wiki/Solutions-evaluation-table
+
+Next steps
+* Dominic: Update the solution table to correct the typo (TDB/TBD) and ensure accuracy of assessments, especially for DODP.
+* All/Committee: Develop high-level scenarios outlining the steps, impacts, and requirements for libraries if moving to either an updated DODP or OPDS, including considerations for device upgrades and implementation steps.
+* All/Committee: Frame specific questions for libraries (and possibly CLD) regarding the cost, investment, and practicality of migrating to either protocol, to gather feedback on real-world implications.
+* All/Committee: Schedule and prepare for the next meeting on the 28th, noting absences (Hadrien, Mathieu).
+
+
 ## Meeting held on March 31, 2026
 
 Topic: Candidate Ranking for existing protocols:

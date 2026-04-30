@@ -1,4 +1,30 @@
 
+## Meeting held on April 28, 2026
+
+The meeting focused on discussing the future direction of the DAISY Online Protocol (DODP) and possibility of integration with OPDS. Participants debated whether to pursue a minor update (DODP 2.1) to address specific issues like authentication problems or develop a completely new protocol (DODP 3.0) using more modern technology. 
+
+Dominic emphasized the need to ensure sufficient library adoption before proceeding with any changes, noting the high costs and potential device replacement requirements. 
+
+Michi from SPS shared that their current DODP implementation is working well and doesn't require immediate changes. Addition of handful of important features should be enough for making the current system work for next 4 or 5 years.
+
+Dominic expressed concerns about the implementation of DODPV3, fearing that without sufficient library adoption, the effort would be wasted. He emphasized the need to ensure a critical mass of interested libraries before proceeding with the new protocol. 
+
+Avneesh suggested three potential paths forward: addressing missing critical features with a minor revision, pursuing a major revision, or evaluating feasibility of merger with OPDS, but OPDS is not under governance of DAISY. 
+
+The discussion included a reference to past standards DAISY 2.02, users and libraries did not feel the need to move to DAISY 3 standards, in spite of many benefits.
+
+The group explored the feasibility of incorporating AI image description capabilities into the protocol, with Dominic and Avneesh agreeing that this functionality would likely be handled by reading systems integrating with external AI APIs rather than being built into the protocol itself.
+
+The team agreed that the next important step is to gather feedback from the libraries that have implemented DODP to determine the best path forward.
+
+The team discussed the schedule of these meetings and decided that since the technical analysis is done, we do not need regular meetings now, instead a small group consisting of Avneesh, Dominic, George and Michi should gather information from DAISY members.
+
+Next steps
+* Avneesh, Dominic, George, Michi: Form a small team to contact libraries and gather feedback on their preferences for incremental version of DODP, or a new protocol which addresses wide spectrum of use cases.
+* Dominic: Compile and share a list of libraries (with contacts) that have implemented DODP, to help the team identify who to reach out to for feedback.
+* Avneesh: Inform the main group that we are pausing the main groups meetings for now.
+
+
 ## Meeting held on April 14, 2026
 
 
